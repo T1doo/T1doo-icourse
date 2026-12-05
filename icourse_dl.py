@@ -37,8 +37,12 @@ SUMMARY = os.environ.get("GITHUB_STEP_SUMMARY")
 MAX_LOGINS = 2  # keep logins few: too many trigger a second-factor check
 
 
+_LIST_LINES: list[str] = []
+
+
 def summary(line=""):
     print(line)
+    _LIST_LINES.append(line)
     if SUMMARY:
         with open(SUMMARY, "a", encoding="utf-8") as f:
             f.write(line + "\n")
@@ -271,6 +275,12 @@ def main():
         search_courses(client, a.term or None)
         if course_ids:
             list_lectures(client, course_ids)
+        # Save the listing as a release asset so it can be read later.
+        out = os.path.join(a.workdir, "list.md")
+        with open(out, "w", encoding="utf-8") as f:
+            f.write("\n".join(_LIST_LINES) + "\n")
+        ensure_release("list", "Course / lecture listing")
+        gh("release", "upload", "list", out, "--clobber")
         return
 
     if not course_ids:
