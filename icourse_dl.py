@@ -227,9 +227,10 @@ def upload(tag: str, path: str) -> list[str]:
 def download_course(client, cid: str, dates: set[str], workdir: str):
     client = ensure_alive(client)
     d = client.get_course_detail(cid)
-    slug = COURSE_SLUGS.get(d["title"], f"c{cid}")
-    tag = slug
-    existing = ensure_release(tag, f"{d['title']} ({cid})")
+    slug = next((v for k, v in COURSE_SLUGS.items()
+                 if d["title"].startswith(k)), "course")
+    tag = f"{slug}-{cid}"  # e.g. linalg-38200; unique even for same title
+    existing = ensure_release(tag, f"{d['title']} - {d['teacher']} ({cid})")
     summary(f"\n### {d['title']} ({cid}) -> release `{tag}`\n")
 
     lectures = sorted((l for l in d["lectures"] if l["has_playback"]),

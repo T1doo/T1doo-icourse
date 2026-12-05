@@ -8,10 +8,13 @@ for exam review. Login/API code adapted from
 - Actions → **iCourse replays** → Run workflow:
   - `list`: searches the newest term for the six course titles and, if
     `course_ids` is given, lists every lecture. Nothing downloaded.
-  - `download`: one Release per course (tag `prob-stat`, `os`, `network`,
-    `linalg`, `toc`, `culture`), one asset per lecture
+  - `download`: one Release per course (tag `<slug>-<course_id>`, e.g.
+    `linalg-38200`), one asset per lecture
     `YYYY-MM-DD_sNN-NN.mp4`, plus `index.json`. Already-uploaded lectures
-    are skipped, so just rerun if a job times out (6h limit).
+    are skipped and lectures without a replay yet are left for later, so
+    rerun any time to pick up new lectures (also after a 6h timeout).
+- Login may need a QR scan (second factor); the QR is pushed to branch
+  `login-qr` as a data-URL image.
 - Files ≥ 2 GiB are split into `.partNN`; join with `cat x.part* > x.mp4`.
 - Keep this repo private: the recordings are for personal study only.
 - Runs can also be started by committing `jobs/request.json`
