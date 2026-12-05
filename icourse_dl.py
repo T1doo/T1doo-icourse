@@ -232,9 +232,27 @@ def upload(tag: str, path: str) -> list[str]:
     return names
 
 
-def download_course(client, cid: str, dates: set[str], workdir: str):
+def matches_slot(lectures, slot: str) -> bool:
+    """slot like "5:1-2" = Friday (ISO weekday 5), sections 1-2."""
+    import datetime
+    wd, secs = slot.split(":")
+    for l in lectures:
+        try:
+            day = datetime.date.fromisoformat(l["date"]).isoweekday()
+        except ValueError:
+            continue
+        if day == int(wd) and f"_s{int(secs.split('-')[0]):02d}-{int(secs.split('-')[1]):02d}" in asset_name(l):
+            return True
+    return False
+
+
+def download_course(client, cid: str, dates: set[str], workdir: str,
+                    slot: str = ""):
     client = ensure_alive(client)
     d = client.get_course_detail(cid)
+    if slot and not matches_slot(d["lectures"], slot):
+        summary(f"\n### {d['title']} ({cid}): not your slot {slot}, skipped")
+        return client
     slug = next((v for k, v in COURSE_SLUGS.items()
                  if d["title"].startswith(k)), "course")
     tag = f"{slug}-{cid}"  # e.g. linalg-38200; unique even for same title
@@ -332,8 +350,9 @@ def main():
 
     if not course_ids:
         sys.exit("download mode needs --courses")
-    for cid in course_ids:
-        client = download_course(client, cid, dates, a.workdir)
+    for spec in course_ids:
+        cid, _, slot = spec.partition("@")  # e.g. 40445@5:1-2
+        client = download_course(client, cid, dates, a.workdir, slot)
 
 
 if __name__ == "__main__":
