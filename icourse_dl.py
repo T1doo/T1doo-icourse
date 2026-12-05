@@ -58,6 +58,7 @@ def login() -> ICourseClient:
                  "to avoid triggering a second-factor check. Rerun later.")
     _logins += 1
     vpn = WebVPNSession()
+    vpn.second_factor = wait_for_sms_code
     try:
         vpn.login()
         vpn.authenticate_icourse()
@@ -66,6 +67,50 @@ def login() -> ICourseClient:
                  "    If this keeps happening, UIS may be asking for a second "
                  "factor (SMS/QR). Log in once in a browser, then retry later.")
     return ICourseClient(vpn)
+
+
+def _git(*args, check=True):
+    return subprocess.run(["git", *args], check=check, text=True,
+                          capture_output=True)
+
+
+def wait_for_sms_code(masked: str, timeout: int = 900) -> str | None:
+    """Tell the operator an SMS was sent, then wait for the code.
+
+    Handoff via two git branches (no secrets involved):
+      sms-status : this job pushes status.txt = "<request id> <masked phone>"
+      sms-code   : operator pushes code.txt  = "<request id> <6-digit code>"
+    """
+    req = f"{os.environ.get('GITHUB_RUN_ID', 'local')}-{_logins}-{int(time.time())}"
+    d = "/tmp/sms-status"
+    _git("init", "-q", d)
+    with open(f"{d}/status.txt", "w") as f:
+        f.write(f"{req} {masked} {time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime())}\n")
+    remote = _git("remote", "get-url", "origin").stdout.strip()
+    _git("-C", d, "add", "status.txt")
+    _git("-C", d, "-c", "user.name=icourse-bot", "-c",
+         "user.email=bot@users.noreply.github.com", "commit", "-qm", "sms sent")
+    hdr = _git("config", "--get-regexp", r"http\..*\.extraheader",
+               check=False).stdout.split("\n")[0]
+    extra = []
+    if hdr:
+        k, v = hdr.split(" ", 1)
+        extra = ["-c", f"{k}={v}"]
+    _git(*extra, "-C", d, "push", "-qf", remote, "HEAD:refs/heads/sms-status")
+    print(f"[2FA] Waiting for code (request {req}) on branch sms-code ...",
+          flush=True)
+    end = time.time() + timeout
+    while time.time() < end:
+        time.sleep(8)
+        r = _git("fetch", "-q", "origin", "+refs/heads/sms-code:refs/sms-code",
+                 check=False)
+        if r.returncode != 0:
+            continue
+        txt = _git("show", "refs/sms-code:code.txt", check=False).stdout.split()
+        if len(txt) >= 2 and txt[0] == req:
+            print("[2FA] Code received.")
+            return txt[1]
+    return None
 
 
 def ensure_alive(client: ICourseClient) -> ICourseClient:
