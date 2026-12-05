@@ -407,7 +407,7 @@ class WebVPNSession:
         print("[2FA] Second factor required; using QR scan.")
         end = time.time() + wait
         rounds = 0
-        while time.time() < end and rounds < 4:
+        while time.time() < end and rounds < 30:
             rounds += 1
             r = self.session.post(
                 get_vpn_url(f"{config.IDP_BASE}/idp/authn/getAuthQr"),
