@@ -305,7 +305,12 @@ class WebVPNSession:
 
         login_token = data.get("loginToken", "")
         if not login_token:
-            raise RuntimeError("No loginToken in iCourse CAS response")
+            second = data.get("second")
+            mods = [m.get("moduleCode") for m in (data.get("data") or [])
+                    if isinstance(m, dict)]
+            raise RuntimeError(
+                "No loginToken in iCourse CAS response "
+                f"(second_factor={second}, methods={mods})")
         print("    loginToken: OK")
 
         # Step 6: Get CAS ticket (through WebVPN)
