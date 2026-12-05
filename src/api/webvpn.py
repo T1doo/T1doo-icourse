@@ -120,8 +120,8 @@ class WebVPNSession:
         self.session = requests.Session()
         self.session.headers.update({"User-Agent": config.USER_AGENT})
         self.logged_in = False
-        # Callable(masked_mobile) -> sms code (str) or None. Set by caller.
-        self.second_factor = None
+        # Callable(qr_text) that shows the second-factor QR to the user.
+        self.on_qr = None
 
     def login(self, student_id: str = None, password: str = None) -> bool:
         """Execute the full 7-step IDP authentication flow.
@@ -316,8 +316,8 @@ class WebVPNSession:
             )
 
         login_token = data.get("loginToken", "")
-        if not login_token and data.get("second") and self.second_factor:
-            login_token = self._sms_second_factor(
+        if not login_token and data.get("second") and self.on_qr:
+            login_token = self._qr_second_factor(
                 data, lck, entity_id, request_type, idp_vpn_base)
         if not login_token:
             second = data.get("second")
@@ -387,67 +387,62 @@ class WebVPNSession:
         print("    Could not verify iCourse auth via API, proceeding...")
         return True
 
-    def _sms_second_factor(self, first: dict, lck: str, entity_id: str,
-                           request_type: str, idp_vpn_base: str) -> str:
-        """Complete the IDP second factor with an SMS code the user supplies.
+    def _qr_second_factor(self, first: dict, lck: str, entity_id: str,
+                          request_type: str, idp_vpn_base: str,
+                          wait: int = 240) -> str:
+        """Complete the IDP second factor by QR scan, like the login page.
 
-        Mirrors the official login page: captcha/checkOpen -> sendSmsMsg ->
-        authExecute(userAndSms). If the page would show a slider captcha we
-        stop: captchas are for a human to solve, not this script.
+        getAuthQr -> show QR to the user -> poll authExecute(qr) until the
+        user has scanned and confirmed in the school app. SMS/mail codes on
+        this IDP sit behind a slider captcha, which we do not automate.
         """
         mods = first.get("moduleCodes") or []
-        if "userAndSms" not in mods:
-            raise RuntimeError(f"Second factor needed, SMS not offered ({mods})")
-        user_name = first.get("userName", "")
+        if "qr" not in mods:
+            raise RuntimeError(f"Second factor needed, QR not offered ({mods})")
         headers = {
             "Content-Type": "application/json",
             "Referer": f"{idp_vpn_base}/ac/",
             "Origin": config.WEBVPN_BASE,
         }
-        print("[2FA] Second factor required; using SMS code.")
-        r = self.session.get(
-            get_vpn_url(f"{config.IDP_BASE}/idp/captcha/checkOpen"),
-            params={"type": "sms"}, headers=headers, timeout=60)
-        try:
-            if str(r.json().get("code")) == "200":
-                raise RuntimeError(
-                    "SMS sending needs a slider captcha; please log in once "
-                    "in a browser, then retry.")
-        except ValueError:
-            pass
+        print("[2FA] Second factor required; using QR scan.")
         r = self.session.post(
-            get_vpn_url(f"{config.IDP_BASE}/idp/authn/sendSmsMsg"),
-            json={"loginName": user_name, "pointJson": None, "token": None,
-                  "lck": lck},
-            headers=headers, timeout=60)
-        resp = r.json()
-        if str(resp.get("code")) != "200":
-            raise RuntimeError(f"sendSmsMsg failed: {resp.get('message')}")
-        mobile = str(first.get("mobile") or "")
-        masked = mobile[:3] + "****" + mobile[-4:] if len(mobile) >= 7 else "?"
-        print(f"[2FA] SMS sent to {masked}")
-        code = self.second_factor(masked)
-        if not code:
-            raise RuntimeError("No SMS code received in time")
+            get_vpn_url(f"{config.IDP_BASE}/idp/authn/getAuthQr"),
+            json={"entityId": entity_id, "lck": lck}, headers=headers,
+            timeout=60)
+        q = r.json()
+        if str(q.get("code")) != "200":
+            raise RuntimeError(f"getAuthQr failed: {q.get('message')}")
+        qr_msg = q["data"]["qrMsg"]
+        qr_token = q["data"]["qrToken"]
+        self.on_qr(qr_msg)
         payload = {
-            "authModuleCode": "userAndSms",
+            "authModuleCode": "qr",
             "authChainCode": first.get("authChainCode", ""),
             "entityId": entity_id,
             "requestNumber": first.get("requestNumber"),
             "requestType": request_type,
             "lck": lck,
-            "authPara": {"loginName": user_name, "smsCode": code},
+            "authPara": {"qrToken": qr_token},
         }
-        r = self.session.post(
-            get_vpn_url(f"{config.IDP_BASE}/idp/authn/authExecute"),
-            json=payload, headers=headers, timeout=60)
-        data = r.json()
-        if str(data.get("code")) != "200" or not data.get("loginToken"):
-            raise RuntimeError(
-                f"SMS step failed (code={data.get('code')}, "
-                f"msg={data.get('message')}, second={data.get('second')})")
-        print("[2FA] SMS code accepted.")
-        return data["loginToken"]
+        end = time.time() + wait
+        last = None
+        while time.time() < end:
+            r = self.session.post(
+                get_vpn_url(f"{config.IDP_BASE}/idp/authn/authExecute"),
+                json=payload, headers=headers, timeout=60)
+            try:
+                data = r.json()
+            except ValueError:
+                data = {}
+            if str(data.get("code")) == "200" and data.get("loginToken"):
+                print("[2FA] QR confirmed.")
+                return data["loginToken"]
+            msg = (data.get("code"), data.get("message"))
+            if msg != last:
+                print(f"[2FA] waiting for scan: {msg}", flush=True)
+                last = msg
+            time.sleep(4)
+        raise RuntimeError("QR was not scanned in time")
 
     def get(self, url: str, **kwargs) -> requests.Response:
         """GET request through WebVPN. Converts URL automatically."""
