@@ -389,7 +389,7 @@ class WebVPNSession:
 
     def _qr_second_factor(self, first: dict, lck: str, entity_id: str,
                           request_type: str, idp_vpn_base: str,
-                          wait: int = 240) -> str:
+                          wait: int = 900) -> str:
         """Complete the IDP second factor by QR scan, like the login page.
 
         getAuthQr -> show QR to the user -> poll authExecute(qr) until the
@@ -405,43 +405,52 @@ class WebVPNSession:
             "Origin": config.WEBVPN_BASE,
         }
         print("[2FA] Second factor required; using QR scan.")
-        r = self.session.post(
-            get_vpn_url(f"{config.IDP_BASE}/idp/authn/getAuthQr"),
-            json={"entityId": entity_id, "lck": lck}, headers=headers,
-            timeout=60)
-        q = r.json()
-        if str(q.get("code")) != "200":
-            raise RuntimeError(f"getAuthQr failed: {q.get('message')}")
-        qr_msg = q["data"]["qrMsg"]
-        qr_token = q["data"]["qrToken"]
-        self.on_qr(qr_msg)
-        payload = {
-            "authModuleCode": "qr",
-            "authChainCode": first.get("authChainCode", ""),
-            "entityId": entity_id,
-            "requestNumber": first.get("requestNumber"),
-            "requestType": request_type,
-            "lck": lck,
-            "authPara": {"qrToken": qr_token},
-        }
         end = time.time() + wait
-        last = None
-        while time.time() < end:
+        rounds = 0
+        while time.time() < end and rounds < 4:
+            rounds += 1
             r = self.session.post(
-                get_vpn_url(f"{config.IDP_BASE}/idp/authn/authExecute"),
-                json=payload, headers=headers, timeout=60)
-            try:
-                data = r.json()
-            except ValueError:
-                data = {}
-            if str(data.get("code")) == "200" and data.get("loginToken"):
-                print("[2FA] QR confirmed.")
-                return data["loginToken"]
-            msg = (data.get("code"), data.get("message"))
-            if msg != last:
-                print(f"[2FA] waiting for scan: {msg}", flush=True)
-                last = msg
-            time.sleep(4)
+                get_vpn_url(f"{config.IDP_BASE}/idp/authn/getAuthQr"),
+                json={"entityId": entity_id, "lck": lck}, headers=headers,
+                timeout=60)
+            q = r.json()
+            if str(q.get("code")) != "200":
+                raise RuntimeError(f"getAuthQr failed: {q.get('message')}")
+            qr_token = q["data"]["qrToken"]
+            self.on_qr(q["data"]["qrMsg"])
+            t0 = time.time()
+            payload = {
+                "authModuleCode": "qr",
+                "authChainCode": first.get("authChainCode", ""),
+                "entityId": entity_id,
+                "requestNumber": first.get("requestNumber"),
+                "requestType": request_type,
+                "lck": lck,
+                "authPara": {"qrToken": qr_token},
+            }
+            last = None
+            expired = False
+            while time.time() < end:
+                try:
+                    r = self.session.post(
+                        get_vpn_url(f"{config.IDP_BASE}/idp/authn/authExecute"),
+                        json=payload, headers=headers, timeout=150)
+                    data = r.json()
+                except (ValueError, requests.exceptions.RequestException) as e:
+                    data = {"code": "err", "message": type(e).__name__}
+                if str(data.get("code")) == "200" and data.get("loginToken"):
+                    print(f"[2FA] QR confirmed after {time.time()-t0:.0f}s.")
+                    return data["loginToken"]
+                msg = (data.get("code"), data.get("message"))
+                if msg != last:
+                    print(f"[2FA] +{time.time()-t0:.0f}s: {msg}", flush=True)
+                    last = msg
+                if str(data.get("code")) == "4005":  # QR expired -> new one
+                    expired = True
+                    break
+                time.sleep(3)
+            if not expired:
+                break
         raise RuntimeError("QR was not scanned in time")
 
     def get(self, url: str, **kwargs) -> requests.Response:
