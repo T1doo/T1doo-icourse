@@ -57,10 +57,18 @@ def login() -> ICourseClient:
         sys.exit(f"[!] Already logged in {_logins} times this run; stopping "
                  "to avoid triggering a second-factor check. Rerun later.")
     _logins += 1
-    vpn = WebVPNSession()
-    vpn.on_qr = publish_qr
     try:
-        vpn.login()
+        for i in range(3):  # WebVPN step alone never asks for a 2nd factor
+            vpn = WebVPNSession()
+            vpn.on_qr = publish_qr
+            try:
+                vpn.login()
+                break
+            except Exception as e:
+                print(f"[Login] WebVPN attempt {i + 1} failed: {e}")
+                if i == 2:
+                    raise
+                time.sleep(10)
         try:
             vpn.authenticate_icourse()
         except RuntimeError as e:
