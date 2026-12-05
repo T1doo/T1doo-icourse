@@ -7,6 +7,7 @@ Handles:
 """
 
 import html as html_mod
+import time
 import re
 from binascii import hexlify, unhexlify
 from urllib.parse import urlparse, urlencode, quote, urljoin
@@ -188,10 +189,19 @@ class WebVPNSession:
         # Pre-flight: probe the WebVPN portal.  A cold session redirects to
         # /login instantly (status 302); a hot session returns 200.  Fail
         # fast on cold — login_with_retry() in main.py will re-login.
-        warmup = self.session.get(
-            config.WEBVPN_BASE + "/", allow_redirects=False, timeout=5,
-        )
-        if warmup.status_code != 200:
+        warmup = None
+        for _ in range(4):
+            try:
+                warmup = self.session.get(
+                    config.WEBVPN_BASE + "/", allow_redirects=False,
+                    timeout=30,
+                )
+                if warmup.status_code == 200:
+                    break
+            except requests.exceptions.RequestException:
+                pass
+            time.sleep(5)
+        if warmup is None or warmup.status_code != 200:
             raise RuntimeError("WebVPN session cold — re-login needed")
 
         idp_vpn_base = get_vpn_url(config.IDP_BASE)

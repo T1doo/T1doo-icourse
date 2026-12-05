@@ -61,7 +61,17 @@ def login() -> ICourseClient:
     vpn.second_factor = wait_for_sms_code
     try:
         vpn.login()
-        vpn.authenticate_icourse()
+        try:
+            vpn.authenticate_icourse()
+        except RuntimeError as e:
+            if "cold" not in str(e):
+                raise
+            # WebVPN cookie did not stick; redo only the WebVPN part once.
+            print("[Login] WebVPN session cold, logging in to WebVPN again")
+            vpn = WebVPNSession()
+            vpn.second_factor = wait_for_sms_code
+            vpn.login()
+            vpn.authenticate_icourse()
     except Exception as e:
         sys.exit(f"[!] Login failed: {type(e).__name__}: {e}\n"
                  "    If this keeps happening, UIS may be asking for a second "
