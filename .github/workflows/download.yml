@@ -1,0 +1,55 @@
+name: iCourse replays
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "list = 只列出课程和讲次；download = 下载并上传到 Releases"
+        type: choice
+        options: [list, download]
+        default: list
+      course_ids:
+        description: "课程 id（course_id=后面的数字），多个用逗号分隔"
+        required: false
+        default: ""
+      dates:
+        description: "可选：只下载这些日期 YYYY-MM-DD，逗号分隔；留空=全部"
+        required: false
+        default: ""
+      term:
+        description: "可选：list 模式搜索课程用的学期代码；留空=最新学期"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: icourse
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Run
+        env:
+          StuId: ${{ secrets.STUID }}
+          UISPsw: ${{ secrets.UISPSW }}
+          GH_TOKEN: ${{ github.token }}
+          MODE: ${{ inputs.mode }}
+          COURSES: ${{ inputs.course_ids }}
+          DATES: ${{ inputs.dates }}
+          TERM: ${{ inputs.term }}
+        run: |
+          if [ -z "$StuId" ] || [ -z "$UISPsw" ]; then
+            echo "::error::Secrets STUID / UISPSW are not set"; exit 1
+          fi
+          python -u icourse_dl.py --mode "$MODE" --courses "$COURSES" \
+            --dates "$DATES" --term "$TERM"

@@ -1,0 +1,283 @@
+"""Download full iCourse replays of your own courses into GitHub Releases.
+
+Modes
+  list      Log in once, search this term's courses for the titles in
+            COURSE_SLUGS, and (if --courses is given) list every lecture.
+            Nothing is downloaded.
+  download  For each course id: one Release per course (tag = slug), one
+            asset per lecture (YYYY-MM-DD_sNN-NN.mp4) plus index.json.
+            Lectures already uploaded are skipped, so a rerun resumes.
+
+Credentials are read from env StuId / UISPsw (filled from repo Secrets).
+"""
+
+import argparse
+import json
+import os
+import re
+import subprocess
+import sys
+import time
+
+from src.api.icourse import ICourseClient
+from src.api.webvpn import WebVPNSession
+
+# Chinese course title -> ASCII release tag
+COURSE_SLUGS = {
+    "中美文化对比研究": "culture",
+    "计算理论基础": "toc",
+    "概率论与数理统计": "prob-stat",
+    "线性代数": "linalg",
+    "计算机网络": "network",
+    "操作系统": "os",
+}
+
+MAX_ASSET = 1900 * 1024 * 1024  # GitHub release assets must be < 2 GiB
+SUMMARY = os.environ.get("GITHUB_STEP_SUMMARY")
+MAX_LOGINS = 2  # keep logins few: too many trigger a second-factor check
+
+
+def summary(line=""):
+    print(line)
+    if SUMMARY:
+        with open(SUMMARY, "a", encoding="utf-8") as f:
+            f.write(line + "\n")
+
+
+_logins = 0
+
+
+def login() -> ICourseClient:
+    global _logins
+    if _logins >= MAX_LOGINS:
+        sys.exit(f"[!] Already logged in {_logins} times this run; stopping "
+                 "to avoid triggering a second-factor check. Rerun later.")
+    _logins += 1
+    vpn = WebVPNSession()
+    try:
+        vpn.login()
+        vpn.authenticate_icourse()
+    except Exception as e:
+        sys.exit(f"[!] Login failed: {type(e).__name__}: {e}\n"
+                 "    If this keeps happening, UIS may be asking for a second "
+                 "factor (SMS/QR). Log in once in a browser, then retry later.")
+    return ICourseClient(vpn)
+
+
+def ensure_alive(client: ICourseClient) -> ICourseClient:
+    if client.check_alive():
+        return client
+    print("[Session] expired, logging in again...")
+    return login()
+
+
+# ---------------------------------------------------------------- list mode
+
+def search_courses(client: ICourseClient, term: str | None):
+    """Search the given (or newest) term for each title in COURSE_SLUGS."""
+    if not term:
+        terms = client.discover_terms(code_min=20, code_max=40)
+        if not terms:
+            summary("No terms found.")
+            return
+        term = terms[0]["code"]
+        summary(f"Newest term: {terms[0]['name']} (code {term})")
+    url = f"{client.base_url}/portal/courseapi/v3/multi-search/get-course-list"
+    summary("\n### Course search\n")
+    summary("| 课程 | course_id | 教师 | 标题 |")
+    summary("|---|---|---|---|")
+    for title in COURSE_SLUGS:
+        resp = client.vpn.get(url, params={
+            "tenant": "222", "term": term, "page": 1, "per_page": 50,
+            "title": title,
+        })
+        try:
+            items = resp.json().get("data", {}).get("list", []) or []
+        except ValueError:
+            items = []
+        if not items:
+            summary(f"| {title} | (not found) | | |")
+        for it in items:
+            summary(f"| {title} | {it.get('id') or it.get('course_id')} | "
+                    f"{it.get('realname', '')} | {it.get('title', '')} |")
+
+
+def list_lectures(client: ICourseClient, course_ids):
+    for cid in course_ids:
+        client = ensure_alive(client)
+        d = client.get_course_detail(cid)
+        lectures = sorted(d["lectures"], key=lambda l: (l["date"], l["sub_title"]))
+        pb = sum(1 for l in lectures if l["has_playback"])
+        summary(f"\n### {d['title']} ({cid}) - {d['teacher']}: "
+                f"{len(lectures)} lectures, {pb} with replay\n")
+        for l in lectures:
+            mark = "" if l["has_playback"] else "  (no replay)"
+            summary(f"- {asset_name(l)}  sub_id={l['sub_id']}  "
+                    f"{l['sub_title']}{mark}")
+    return client
+
+
+# ------------------------------------------------------------ download mode
+
+def asset_name(lecture: dict) -> str:
+    sections = ""
+    m = re.search(r"第\s*(\d+)\s*(?:[-~至]\s*(\d+))?\s*节", lecture["sub_title"])
+    if m:
+        a = int(m.group(1))
+        b = int(m.group(2) or a)
+        sections = f"_s{a:02d}-{b:02d}"
+    return f"{lecture['date']}{sections}.mp4"
+
+
+def gh(*args, check=True, capture=False):
+    return subprocess.run(["gh", *args], check=check, text=True,
+                          capture_output=capture)
+
+
+def ensure_release(tag: str, title: str) -> set[str]:
+    r = gh("release", "view", tag, "--json", "assets", check=False, capture=True)
+    if r.returncode != 0:
+        gh("release", "create", tag, "--title", title,
+           "--notes", f"iCourse replays: {title}")
+        return set()
+    return {a["name"] for a in json.loads(r.stdout)["assets"]}
+
+
+def download(client: ICourseClient, url: str, path: str):
+    t0 = time.time()
+    resp = client.vpn.get(url, stream=True, timeout=(30, 300))
+    resp.raise_for_status()
+    total = int(resp.headers.get("content-length", 0))
+    done, last = 0, 0.0
+    with open(path + ".part", "wb") as f:
+        for chunk in resp.iter_content(chunk_size=1 << 20):
+            f.write(chunk)
+            done += len(chunk)
+            if time.time() - last > 30:
+                last = time.time()
+                pct = f"{done * 100 // total}%" if total else ""
+                print(f"    {done >> 20} MB {pct}", flush=True)
+    if total and done < total:
+        raise RuntimeError(f"incomplete download {done}/{total}")
+    os.replace(path + ".part", path)
+    print(f"    done: {done >> 20} MB in {time.time() - t0:.0f}s")
+
+
+def upload(tag: str, path: str) -> list[str]:
+    """Upload file (split into parts if >= 2 GiB). Returns asset names."""
+    size = os.path.getsize(path)
+    if size <= MAX_ASSET:
+        gh("release", "upload", tag, path, "--clobber")
+        return [os.path.basename(path)]
+    subprocess.run(["split", "-b", str(MAX_ASSET), "-d", "-a", "2",
+                    path, path + ".part"], check=True)
+    os.remove(path)
+    names = []
+    for p in sorted(x for x in os.listdir(os.path.dirname(path) or ".")
+                    if x.startswith(os.path.basename(path) + ".part")):
+        full = os.path.join(os.path.dirname(path) or ".", p)
+        gh("release", "upload", tag, full, "--clobber")
+        os.remove(full)
+        names.append(p)
+    return names
+
+
+def download_course(client, cid: str, dates: set[str], workdir: str):
+    client = ensure_alive(client)
+    d = client.get_course_detail(cid)
+    slug = COURSE_SLUGS.get(d["title"], f"c{cid}")
+    tag = slug
+    existing = ensure_release(tag, f"{d['title']} ({cid})")
+    summary(f"\n### {d['title']} ({cid}) -> release `{tag}`\n")
+
+    lectures = sorted((l for l in d["lectures"] if l["has_playback"]),
+                      key=lambda l: (l["date"], l["sub_title"]))
+    seen_names: set[str] = set()
+    index = []
+    for l in lectures:
+        name = asset_name(l)
+        if name in seen_names:  # duplicate date+sections -> add sub_id
+            name = name[:-4] + f"_{l['sub_id']}.mp4"
+        seen_names.add(name)
+        entry = {"file": name, "sub_id": l["sub_id"], "date": l["date"],
+                 "sub_title": l["sub_title"], "lecturer": l["lecturer_name"]}
+        index.append(entry)
+        if dates and l["date"] not in dates:
+            continue
+        if name in existing or (name + ".part00") in existing:
+            print(f"[skip] {name} already uploaded")
+            continue
+        print(f"[get ] {name} ({l['sub_title']})", flush=True)
+        try:
+            client = ensure_alive(client)
+            url = client.get_video_url(cid, l["sub_id"])
+            if not url:
+                summary(f"- {name}: no video URL, skipped")
+                continue
+            path = os.path.join(workdir, name)
+            for attempt in range(3):
+                try:
+                    download(client, url, path)
+                    break
+                except Exception as e:
+                    print(f"    attempt {attempt + 1} failed: {e}")
+                    if attempt == 2:
+                        raise
+                    time.sleep(10)
+                    client = ensure_alive(client)
+                    url = client.get_video_url(cid, l["sub_id"])
+            entry["assets"] = upload(tag, path)
+            summary(f"- {name}: uploaded")
+        except SystemExit:
+            raise
+        except Exception as e:
+            summary(f"- {name}: FAILED ({type(e).__name__}: {e})")
+        finally:
+            for p in (os.path.join(workdir, name),
+                      os.path.join(workdir, name + ".part")):
+                if os.path.exists(p):
+                    os.remove(p)
+
+    idx_path = os.path.join(workdir, "index.json")
+    with open(idx_path, "w", encoding="utf-8") as f:
+        json.dump({"course_id": cid, "title": d["title"],
+                   "teacher": d["teacher"], "lectures": index},
+                  f, ensure_ascii=False, indent=2)
+    gh("release", "upload", tag, idx_path, "--clobber")
+    os.remove(idx_path)
+    return client
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--mode", choices=["list", "download"], default="list")
+    ap.add_argument("--courses", default="",
+                    help="comma/space separated course ids")
+    ap.add_argument("--dates", default="",
+                    help="optional YYYY-MM-DD list; empty = all lectures")
+    ap.add_argument("--term", default="", help="term code for list search")
+    ap.add_argument("--workdir", default="videos")
+    a = ap.parse_args()
+
+    course_ids = [c for c in re.split(r"[,\s]+", a.courses) if c]
+    dates = {x for x in re.split(r"[,\s]+", a.dates) if x}
+    os.makedirs(a.workdir, exist_ok=True)
+
+    client = login()
+    info = client.get_userinfo()
+    print(f"[*] Logged in (user id {info.get('id')})")
+
+    if a.mode == "list":
+        search_courses(client, a.term or None)
+        if course_ids:
+            list_lectures(client, course_ids)
+        return
+
+    if not course_ids:
+        sys.exit("download mode needs --courses")
+    for cid in course_ids:
+        client = download_course(client, cid, dates, a.workdir)
+
+
+if __name__ == "__main__":
+    main()
