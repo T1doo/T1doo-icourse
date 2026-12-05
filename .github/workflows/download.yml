@@ -1,6 +1,9 @@
 name: iCourse replays
 
 on:
+  push:
+    branches: [main]
+    paths: [jobs/request.json]
   workflow_dispatch:
     inputs:
       mode:
@@ -48,8 +51,30 @@ jobs:
           DATES: ${{ inputs.dates }}
           TERM: ${{ inputs.term }}
         run: |
-          if [ -z "$StuId" ] || [ -z "$UISPsw" ]; then
-            echo "::error::Secrets STUID / UISPSW are not set"; exit 1
+          set -o pipefail
+          mkdir -p videos
+          if [ "${{ github.event_name }}" = "push" ]; then
+            # jobs/request.json: {"mode": "list", "course_ids": "", "dates": "", "term": ""}
+            MODE=$(jq -r '.mode // "list"' jobs/request.json)
+            COURSES=$(jq -r '.course_ids // ""' jobs/request.json)
+            DATES=$(jq -r '.dates // ""' jobs/request.json)
+            TERM=$(jq -r '.term // ""' jobs/request.json)
           fi
-          python -u icourse_dl.py --mode "$MODE" --courses "$COURSES" \
-            --dates "$DATES" --term "$TERM"
+          {
+            echo "run ${{ github.run_id }} mode=$MODE courses=$COURSES dates=$DATES"
+            if [ -z "$StuId" ] || [ -z "$UISPsw" ]; then
+              echo "ERROR: Secrets STUID / UISPSW are not set"; exit 1
+            fi
+            python -u icourse_dl.py --mode "$MODE" --courses "$COURSES" \
+              --dates "$DATES" --term "$TERM"
+          } 2>&1 | tee videos/run.log
+      - name: Save log to the "logs" release
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          [ -f videos/run.log ] || exit 0
+          gh release view logs >/dev/null 2>&1 || \
+            gh release create logs --title "Run logs" --notes "Latest run logs"
+          cp videos/run.log "videos/run-${{ github.run_id }}.log"
+          gh release upload logs "videos/run-${{ github.run_id }}.log" videos/run.log --clobber

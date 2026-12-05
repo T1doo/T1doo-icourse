@@ -14,3 +14,6 @@ for exam review. Login/API code adapted from
     are skipped, so just rerun if a job times out (6h limit).
 - Files ≥ 2 GiB are split into `.partNN`; join with `cat x.part* > x.mp4`.
 - Keep this repo private: the recordings are for personal study only.
+- Runs can also be started by committing `jobs/request.json`
+  (`{"mode": "list"|"download", "course_ids": "...", "dates": "...", "term": ""}`).
+  Each run's log is saved to the `logs` release (secrets are masked).
