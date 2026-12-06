@@ -1,6 +1,6 @@
 """从回放视频截取画面、去重、拼成缩略图拼版，供 Claude 读图。
 用法:
-  python3 frames.py <video.mp4> <out_dir> --preset <probstat|linalg-zhang|linalg-kan|os|toc>
+  python3 frames.py <video.mp4> <out_dir> --preset <probstat|linalg-zhang|linalg-kan|os|network|toc>
   自定义区域: --regions "screen:1230,70,1910,490;board:480,150,940,460" --every 6 --th 6
 区域坐标都是原始 1920x1080 画面里的像素 (x1,y1,x2,y2)。换课程/教室时先截一张全图看坐标。
 输出:
@@ -22,6 +22,8 @@ PRESETS = {
                    "every": 20, "th": 5, "sheet": (4, 2, 430)},
     # 操作系统（谢志鹏）：后方机位，右侧投影 PPT + 中间小黑板
     "os": {"regions": {"screen": (1230, 70, 1910, 490), "board": (480, 150, 940, 460)}, "every": 6, "th": 6, "sheet": (2, 4, 680)},
+    # 计算机网络（陈阳）：正面机位，右侧投影中文 PPT（右上角被投影仪挡住一小块），左侧黑板基本不用
+    "network": {"regions": {"screen": (800, 80, 1890, 710)}, "every": 6, "th": 6, "sheet": (2, 4, 640)},
     # 计算理论（李元）：机位正对投影幕
     "toc": {"regions": {"screen": (120, 80, 1860, 780)}, "every": 3, "th": 6, "sheet": (2, 4, 640)},
 }

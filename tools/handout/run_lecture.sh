@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # 一节课全流程：下载 → 抽音频 → 转写 → 截帧去重 → 删视频。
-# 用法: run_lecture.sh <release_tag> <日期前缀> <输出根目录> <probstat|linalg-zhang|linalg-kan|os|toc> ["课程提示词"]
+# 用法: run_lecture.sh <release_tag> <日期前缀> <输出根目录> <probstat|linalg-zhang|linalg-kan|os|network|toc> ["课程提示词"]
 # 例:   run_lecture.sh prob-stat-39125 2026-12-04 /mnt/project-files/prob-stat board "以下是复旦大学概率论与数理统计课程的课堂录音，使用简体中文。"
 # 产物: <输出根目录>/<日期前缀>/{transcript.jsonl,transcript.txt,kept/,sheets/}
 set -euo pipefail
