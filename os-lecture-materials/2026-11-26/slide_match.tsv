@@ -1,0 +1,180 @@
+shot	chapter	page	score	margin	ocr_first_line
+0h00m00s_screen.jpg	X		0.12	0.00	智慧教学资源平台
+0h00m55s_screen.jpg			0.00	0.00	
+0h00m59s_screen.jpg			0.00	0.00	
+0h01m17s_screen.jpg			0.00	0.00	
+0h01m49s_screen.jpg	8	1	1.00	0.39	VirtualMemory（虚拟内存）
+0h02m35s_screen.jpg	8	14	1.00	0.36	Contents
+0h02m49s_screen.jpg	8	18	1.00	0.66	Page Table Entry(2)
+0h04m07s_screen.jpg	8	24	1.00	0.41	PageTableStructure(1)
+0h05m35s_screen.jpg	8	51	1.00	0.59	Translation Lookaside Buffer
+0h06m05s_screen.jpg	8	64	0.87	0.48	TranslationLookaside Buffer(TLB)
+0h06m11s_screen.jpg	8	63	1.00	0.53	Translation Lookaside Buffer(TLB)
+0h07m40s_screen.jpg	8	64	0.88	0.44	Translation Lookaside Buffer (TLB)
+0h09m12s_screen.jpg	8	65	1.00	0.58	PageSize(1)
+0h10m08s_screen.jpg	8	66	0.92	0.41	Page Size
+0h10m18s_screen.jpg	8	66	0.92	0.41	Page Size
+0h11m20s_screen.jpg	8	67	0.97	0.41	Page Size
+0h11m48s_screen.jpg	8	68	0.95	0.64	Page Size
+0h13m00s_screen.jpg	8	69	0.99	0.64	Page Size
+0h13m46s_screen.jpg	8	70	0.98	0.58	PageSize
+0h14m55s_screen.jpg	8	71	1.00	0.59	PageSize
+0h17m45s_screen.jpg	8	74	1.00	0.60	Segmentation (3)
+0h18m29s_screen.jpg	8	83	0.40	0.06	The segment table must be in main memory to be accessed
+0h18m35s_screen.jpg	8	77	0.88	0.00	Paging VS Segmentation
+0h18m47s_screen.jpg	8	85	1.00	0.00	Operating System
+0h19m29s_screen.jpg	8	86	1.00	0.68	SwapSpaceonDisk
+0h20m41s_screen.jpg	8	87	0.54	0.31	PFN1
+0h21m58s_screen.jpg	8	88	0.98	0.59	Three Fundamental Choices in
+0h23m36s_screen.jpg	8	89	1.00	0.68	Comments about the Fundamental
+0h23m40s_screen.jpg	8	88	0.97	0.56	Three Fundamental Choices in
+0h24m16s_screen.jpg	8	89	1.00	0.68	Comments about the Fundamental
+0h25m34s_screen.jpg	8	90	0.93	0.54	Operating System Policies for Virtual
+0h26m30s_screen.jpg	8	90	0.96	0.55	Operating System Policies for Virtual
+0h26m54s_screen.jpg	8	90	0.97	0.57	Operating System Policies for Virtual
+0h28m55s_screen.jpg	8	90	0.96	0.55	Operating System Policies for Virtual
+0h29m19s_screen.jpg	8	90	0.96	0.55	Operating System Policies for Virtual
+0h29m41s_screen.jpg	8	90	0.96	0.56	Operating System Policies for Virtual
+0h29m59s_screen.jpg	8	90	0.96	0.56	Operating System Policies for Virtual
+0h30m37s_screen.jpg	8	91	0.96	0.48	Overhead Caused by Page Faults
+0h31m45s_screen.jpg	8	92	1.00	0.51	FetchPolicy(1)
+0h32m59s_screen.jpg	8	93	1.00	0.61	FetchPolicy(2)
+0h34m09s_screen.jpg	8	93	1.00	0.61	FetchPolicy(2)
+0h34m45s_screen.jpg	8	93	1.00	0.61	FetchPolicy(2)
+0h34m49s_screen.jpg	8	94	0.99	0.61	Placement Policy (l)
+0h36m04s_screen.jpg	8	95	1.00	0.64	PlacementPolicy (2)
+0h37m08s_screen.jpg	8	96	1.00	0.68	ReplacementPolicy(1)
+0h38m24s_screen.jpg	8	96	1.00	0.68	ReplacementPolicy(1)
+0h38m56s_screen.jpg	8	96	1.00	0.68	ReplacementPolicy(1)
+0h39m20s_screen.jpg	8	96	1.00	0.68	ReplacementPolicy(1)
+0h40m16s_screen.jpg	8	96	1.00	0.68	ReplacementPolicy(1)
+0h40m26s_screen.jpg	8	97	1.00	0.58	ReplacementPolicy(2)
+0h41m12s_screen.jpg	8	97	1.00	0.58	ReplacementPolicy(2)
+0h42m33s_screen.jpg	8	97	1.00	0.58	ReplacementPolicy(2)
+0h44m13s_screen.jpg	8	98	0.97	0.60	ReplacementPolicy(3)
+0h44m33s_screen.jpg	8	98	0.97	0.61	ReplacementPolicy(3)
+0h44m37s_screen.jpg	8	98	0.97	0.60	ReplacementPolicy(3)
+0h45m13s_screen.jpg	8	99	1.00	0.64	BasicReplacementAlgorithms
+0h47m07s_screen.jpg	8	100	1.00	0.61	Optimal Policy
+0h57m35s_screen.jpg	8	101	0.98	0.11	This example assumes afixed frame allocation (fixed
+0h58m27s_screen.jpg	8	101	0.87	0.09	This example assumes a fixed frame gllocgtion (fixed
+0h58m37s_screen.jpg	8	101	0.92	0.12	This example assumes afixed frame allocgtion (fixed
+0h58m57s_screen.jpg	8	101	0.87	0.09	This example assumes a fixed frame allocgtion (fixed
+0h59m05s_screen.jpg	8	101	0.89	0.09	This example assumes a fixed frame allocgtion (fixed
+0h59m19s_screen.jpg	8	101	0.87	0.09	This example assumes a fixed frame allocgtion (fixed
+1h00m21s_screen.jpg	8	101	0.88	0.09	This example assumes afixed frame allocgtion (fixed
+1h01m13s_screen.jpg	8	101	0.92	0.12	This example assumes a fixed frame allocgtion (fixed
+1h01m31s_screen.jpg	8	101	0.87	0.09	This example assumes afixed frame allocgtion (fixed
+1h01m37s_screen.jpg	8	101	0.85	0.09	This example assumes afixed frame allocgtion (fixed
+1h02m17s_screen.jpg	8	102	0.98	0.64	First-ln-First-Out
+1h02m57s_screen.jpg	8	102	0.96	0.62	First-ln-First-Out
+1h03m36s_screen.jpg	8	102	0.98	0.64	First-n-First-Out
+1h04m20s_screen.jpg	8	102	0.97	0.63	First-ln-First-Out
+1h04m42s_screen.jpg	8	103	0.96	0.03	This example assumes a fixed frame allocation (fixed
+1h05m08s_screen.jpg	8	103	0.99	0.03	This example assumes afixed frame allocation (fixed
+1h05m16s_screen.jpg	8	103	0.97	0.03	This example assumes a fixed frame allocation (fixed
+1h05m50s_screen.jpg	8	103	0.99	0.03	This example assumes a fixed frame allocation (fixed
+1h05m54s_screen.jpg	8	103	0.99	0.03	This example assumes a fixed frame allocation (fixed
+1h06m02s_screen.jpg	8	103	0.99	0.03	This example assumes a fixed frame allocation (fixed
+1h06m06s_screen.jpg	8	103	0.99	0.03	This example assumes a fixed frame allocation (fixed
+1h06m20s_screen.jpg	8	103	0.99	0.03	This example assumes a fixed frame allocation (fixed
+1h06m26s_screen.jpg	8	103	0.99	0.03	This example assumes a fixed frame allocation (fixed
+1h07m58s_screen.jpg	8	105	1.00	0.59	Belady'sAnomaly
+1h08m46s_screen.jpg	8	105	1.00	0.59	Belady'sAnomaly
+1h09m06s_screen.jpg	8	105	1.00	0.59	Belady'sAnomaly
+1h13m51s_screen.jpg	8	106	1.00	0.65	Belady'sAnomaly
+1h15m13s_screen.jpg	8	106	1.00	0.65	Belady'sAnomaly
+1h15m45s_screen.jpg	8	106	1.00	0.65	Belady'sAnomaly
+1h18m24s_screen.jpg	8	108	1.00	0.59	LeastRecentlyUse(LRU)
+1h18m28s_screen.jpg	8	106	1.00	0.65	Belady'sAnomaly
+1h19m50s_screen.jpg	8	108	1.00	0.59	Least RecentlyUse(LRU)
+1h20m56s_screen.jpg	8	108	1.00	0.59	Least RecentlyUse(LRU)
+1h21m10s_screen.jpg	8	109	0.96	0.02	This example assumes a fixed frame allocation (fixed
+1h21m18s_screen.jpg	8	109	0.99	0.02	This example assumes a fixed frame allocation (fixed
+1h21m28s_screen.jpg	8	109	0.99	0.02	This example assumes a fixed frame allocation (fixed
+1h22m10s_screen.jpg	8	109	0.99	0.02	This example assumes a fixed frame allocation (fixed
+1h22m16s_screen.jpg	8	109	0.99	0.02	This example assumes a fixed frame allocation (fixed
+1h22m38s_screen.jpg	8	109	0.99	0.02	This example assumes a fixed frame allocation (fixed
+1h22m56s_screen.jpg	8	109	0.99	0.02	This example assumes a fixed frame allocation (fixed
+1h23m14s_screen.jpg	8	109	0.99	0.02	This example assumes a fixed frame allocation (fixed
+1h23m34s_screen.jpg	8	110	1.00	0.69	LeastRecentlyUsed(LRU)
+1h24m18s_screen.jpg	8	111	1.00	0.51	LeastRecentlyUse
+1h25m33s_screen.jpg	8	112	1.00	0.60	LeastRecentlyUse
+1h26m23s_screen.jpg	8	112	1.00	0.60	LeastRecentlyUse
+1h26m27s_screen.jpg	8	112	1.00	0.60	LeastRecentlyUse
+1h27m33s_screen.jpg	8	112	1.00	0.60	LeastRecentlyUse
+1h27m49s_screen.jpg	8	112	1.00	0.60	LeastRecentlyUse
+1h27m55s_screen.jpg	8	113	0.89	0.50	LeastRecentlyUse
+1h29m09s_screen.jpg	8	114	0.93	0.50	0423
+1h31m03s_screen.jpg	8	115	1.00	0.63	LeastRecentlyUse
+1h31m41s_screen.jpg	8	116	1.00	0.59	Practical Solutions:Approximating LRU
+1h32m04s_screen.jpg	8	117	1.00	0.62	Additional-Reference-BitsAlgorithm
+1h32m50s_screen.jpg	8	117	0.99	0.62	Additional-Reference-Bits/Algorithm
+1h33m42s_screen.jpg	8	117	1.00	0.62	Additional-Reference-Bits/Algorithm
+1h33m58s_screen.jpg	8	118	1.00	0.57	ReplacementPolicy
+1h34m02s_screen.jpg	8	117	1.00	0.62	Additional-Reference-Bits/Algorithm
+1h34m22s_screen.jpg	8	118	1.00	0.57	ReplacementPolicy
+1h35m22s_screen.jpg	8	119	0.99	0.61	Second Chance Algorithm
+1h38m10s_screen.jpg	8	119	0.99	0.61	Second ChanceAlgorithm
+1h38m44s_screen.jpg	8	119	0.99	0.61	Second ChanceAlgorithm
+1h38m58s_screen.jpg	8	120	0.97	0.46	ClockPolicy
+1h40m05s_screen.jpg	8	120	0.97	0.46	ClockPolicy
+1h40m41s_screen.jpg	8	120	0.97	0.46	Clock Policy
+1h40m55s_screen.jpg	8	121	0.80	0.41	First frame in circular
+1h41m13s_screen.jpg	8	121	0.80	0.41	First frame in circular
+1h41m35s_screen.jpg	8	121	0.77	0.37	First frame in circular
+1h43m39s_screen.jpg	8	122	0.98	0.02	This example assumes a fixed frame allocation (fixed
+1h57m55s_screen.jpg	8	122	0.98	0.02	This example assumes a fixed frame allocation (fixed
+1h58m11s_screen.jpg	8	122	0.98	0.02	This example assumes a fixed frame allocation (fixed
+1h58m53s_screen.jpg	8	122	0.96	0.02	This example assumes a fixed frame allocation (fixed
+1h59m05s_screen.jpg	8	122	0.96	0.02	This example assumes afixed frame allocation (fixed
+1h59m13s_screen.jpg	8	122	0.98	0.02	This example assumes a fixed frame allocation (fixed
+1h59m25s_screen.jpg	8	122	0.95	0.02	This example assumes a fixed frame allocation fixed
+1h59m39s_screen.jpg	8	122	0.98	0.02	This example assumes a fixed frame allocation (fixed
+1h59m47s_screen.jpg	8	122	0.98	0.02	This example assumes a fixed frame allocation (fixed
+2h00m03s_screen.jpg	8	122	0.98	0.02	This example assumes a fixed frame allocation (fixed
+2h00m26s_screen.jpg	8	123	1.00	0.49	ClockPolicy
+2h00m56s_screen.jpg	8	124	0.99	0.68	An EnhancedClockPolicy
+2h03m26s_screen.jpg	8	124	0.98	0.67	AnEnhancedClockPolicy
+2h03m46s_screen.jpg	8	124	0.99	0.68	An EnhancedClock Policy
+2h03m50s_screen.jpg	8	125	0.99	0.60	An Enhanced ClockPolicy
+2h06m32s_screen.jpg	8	125	0.98	0.59	An Enhanced Clock Policy
+2h07m37s_screen.jpg	8	126	1.00	0.54	AnEnhancedClockPolicy
+2h07m59s_screen.jpg	8	121	0.16	0.01	First frame in
+2h08m05s_screen.jpg	8	128	0.99	0.63	Counting-Based Policies
+2h08m53s_screen.jpg	8	129	1.00	0.61	Which One is the Best?
+2h09m45s_screen.jpg	8	130	0.98	0.61	Page Buffering (1)
+2h12m53s_screen.jpg	8	130	0.98	0.61	Page Buffering (1)
+2h13m17s_screen.jpg	8	131	1.00	0.60	PageBuffering(2)
+2h14m40s_screen.jpg	8	132	0.99	0.59	Page Buffering (3)
+2h15m02s_screen.jpg	8	132	0.99	0.59	Page Buffering(3)
+2h15m18s_screen.jpg	8	132	1.00	0.60	Page Buffering(3)
+2h16m20s_screen.jpg	8	133	1.00	0.46	PageBuffering (4)
+2h17m02s_screen.jpg	8	134	1.00	0.56	PageBuffering(5)
+2h19m26s_screen.jpg	8	135	1.00	0.58	Resident Set Management (1)
+2h20m36s_screen.jpg	8	135	1.00	0.58	Resident Set Management (1)
+2h20m42s_screen.jpg	8	135	0.99	0.57	Resident Set Management (l)
+2h22m29s_screen.jpg	8	136	0.98	0.47	Resident Set Management (2)
+2h23m13s_screen.jpg	8	136	1.00	0.48	Resident Set Management (2)
+2h23m37s_screen.jpg	8	136	0.99	0.47	Resident Set Management (2)
+2h23m59s_screen.jpg	8	137	0.99	0.57	Resident Set Management (3)
+2h25m43s_screen.jpg	8	137	0.99	0.57	Resident Set Management (3)
+2h25m59s_screen.jpg	8	137	0.98	0.56	Resident Set Management (3)
+2h27m13s_screen.jpg	8	138	1.00	0.59	Resident Set Management (4)
+2h28m24s_screen.jpg	8	138	0.99	0.59	Resident Set Management (4)
+2h28m34s_screen.jpg	8	138	0.99	0.59	Resident Set Management (4)
+2h28m46s_screen.jpg	8	139	1.00	0.58	Resident Set Management (5)
+2h29m40s_screen.jpg	8	139	1.00	0.58	Resident Set Management (5)
+2h30m04s_screen.jpg	8	140	1.00	0.51	Resident Set Management (6)
+2h31m28s_screen.jpg	8	141	0.97	0.30	Resident Set Management (7)
+2h31m50s_screen.jpg	8	142	0.99	0.65	Working Set Strategy (1)
+2h34m30s_screen.jpg	8	143	1.00	0.58	Working Set Strategy (2)
+2h35m24s_screen.jpg	7	96	0.18	0.00	Sequence of
+2h36m11s_screen.jpg	8	145	0.98	0.48	Working SetSize
+2h38m33s_screen.jpg	8	146	1.00	0.53	Working Set Strategy (3)
+2h39m39s_screen.jpg	8	146	0.98	0.52	Working Set Strategy (3)
+2h39m45s_screen.jpg	8	146	0.98	0.52	Working Set Strategy (3)
+2h41m03s_screen.jpg	8	148	1.00	0.52	Working Set Strategy (5)
+2h41m19s_screen.jpg			0.00	0.00	
+2h41m49s_screen.jpg	8	148	0.98	0.50	Working Set Strategy (5)
+2h47m36s_screen.jpg			0.00	0.00	

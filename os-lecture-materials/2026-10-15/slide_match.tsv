@@ -1,0 +1,121 @@
+shot	chapter	page	score	margin	ocr_first_line
+0h00m00s_screen.jpg	5	39	0.98	0.62	Dekker'sAlgorithm
+0h00m11s_screen.jpg	5	53	0.94	0.57	Peterson's Algorithm
+0h00m15s_screen.jpg	5	54	0.72	0.10	boolean flag[2]=(false,false);
+0h00m37s_screen.jpg	5	53	0.94	0.57	Peterson's Algorithm
+0h00m49s_screen.jpg	5	36	1.00	0.64	Ways to Satisfy the Requirementsfor
+0h00m57s_screen.jpg	5	37	1.00	0.03	Mutual Exclusion:
+0h02m01s_screen.jpg	5	35	0.99	0.61	Mutual ExclusioninOKernel
+0h02m05s_screen.jpg	5	36	1.00	0.64	Ways to Satisfythe Requirements for
+0h03m39s_screen.jpg	5	43	1.00	0.56	Dekker's Algorithm
+0h03m45s_screen.jpg	5	44	0.72	0.25	Enum boolean (false=o; true=l;);
+0h05m27s_screen.jpg	5	53	0.95	0.57	Peterson's Algorithm
+0h05m55s_screen.jpg	5	54	0.78	0.12	boolean flag[2]-(false,false);
+0h12m00s_screen.jpg	5	56	1.00	0.41	Hardware Support
+0h12m14s_screen.jpg	5	57	1.00	0.59	Interrupt Disabling (1)
+0h12m36s_screen.jpg	5	57	1.00	0.59	Interrupt Disabling (1)
+0h12m54s_screen.jpg	5	57	1.00	0.59	Interrupt Disabling (1)
+0h16m30s_screen.jpg	5	57	1.00	0.59	Interrupt Disabling (1)
+0h16m36s_screen.jpg	5	57	1.00	0.59	Interrupt Disabling (1)
+0h16m40s_screen.jpg	5	57	1.00	0.59	Interrupt Disabling (1)
+0h17m02s_screen.jpg	5	58	0.99	0.67	Interrupt Disabling (2)
+0h17m31s_screen.jpg	5	58	1.00	0.68	Interrupt Disabling (2)
+0h17m45s_screen.jpg	5	58	1.00	0.68	Interrupt Disabling (2)
+0h18m29s_screen.jpg	5	59	1.00	0.38	Interrupt Disabling (3)
+0h18m49s_screen.jpg	5	60	1.00	0.63	Special Machine Instructions
+0h20m39s_screen.jpg	5	61	0.99	0.63	‘Test and Set"Instruction
+0h23m27s_screen.jpg	5	62	0.95	0.47	Test and Set"Instruction
+0h25m11s_screen.jpg	5	62	0.92	0.44	"Test and Set" Instruction
+0h25m35s_screen.jpg	5	63	0.90	0.13	Mutual Exclusion with testset()
+0h28m26s_screen.jpg	5	61	0.94	0.57	"Testand Set"Instruction
+0h28m42s_screen.jpg	5	61	0.99	0.64	"Test and Set"Instruction
+0h28m50s_screen.jpg	5	62	0.92	0.44	"Test and Set"Instruction
+0h29m02s_screen.jpg	5	64	1.00	0.56	"exchange"Instruction
+0h29m56s_screen.jpg	5	65	0.91	0.18	Mutual Exclusion with exchange ()
+0h32m50s_screen.jpg	5	66	0.85	0.57	XCHGonIntelx86CPUs
+0h34m00s_screen.jpg	5	67	1.00	0.59	Advantages of Machine-Instruction
+0h34m53s_screen.jpg	5	68	0.99	0.61	Disadvantages of Machine-Instruction
+0h35m29s_screen.jpg	5	65	0.90	0.18	Mutual Exclusion with exchange()
+0h35m33s_screen.jpg	5	68	0.98	0.60	Disadvantages of Machine-Instruction
+0h40m07s_screen.jpg			0.00	0.00	Semaphores
+0h40m29s_screen.jpg	5	70	0.97	0.53	Contents
+0h41m11s_screen.jpg	5	71	1.00	0.48	Semaphores
+0h41m19s_screen.jpg	5	72	1.00	0.57	What is a semaphore?
+0h42m01s_screen.jpg	5	72	1.00	0.57	What is a semaphore?
+0h43m34s_screen.jpg	5	72	1.00	0.57	What is a semaphore?
+0h43m58s_screen.jpg	5	73	0.82	0.12	A Definition of Semaphore Primitives
+0h45m44s_screen.jpg	5	74	0.93	0.34	A Definition of Binary Semaphore (二
+0h46m16s_screen.jpg	5	74	0.83	0.29	A Definition of Binary Semaphore (二
+0h47m08s_screen.jpg	5	74	0.89	0.31	A Definition of Binary Semaphore (二
+0h50m28s_screen.jpg	5	74	0.89	0.35	A Definition of Binary Semaphore(二
+0h59m03s_screen.jpg	5	73	0.93	0.14	A Definition of Semaphore Primitives
+1h00m23s_screen.jpg	5	75	1.00	0.67	Strong Semaphore vs. Weak Semaphore
+1h00m27s_screen.jpg	5	76	1.00	0.56	An Example of Semaphore Mechanism
+1h00m58s_screen.jpg	5	77	0.62	0.24	The semaphore count is
+1h03m44s_screen.jpg	5	77	0.59	0.22	The semaphore count is
+1h05m12s_screen.jpg	5	95	0.36	0.02	Processor
+1h06m32s_screen.jpg	5	79	0.96	0.24	Mutual Exclusion (l)
+1h09m08s_screen.jpg	5	80	0.31	0.02	lock
+1h09m14s_screen.jpg	5	81	0.94	0.44	Mutual Exclusion (2)
+1h10m05s_screen.jpg	5	82	1.00	0.62	Producer/ConsumerProblem
+1h10m49s_screen.jpg	5	82	1.00	0.62	Producer/ConsumerProblem
+1h11m27s_screen.jpg	5	82	1.00	0.62	Producer/ConsumerProblem
+1h12m41s_screen.jpg	5	83	0.53	0.14	Infinite Buffer
+1h14m03s_screen.jpg	5	84	0.86	0.35	Producer With Infinite Buffer
+1h15m17s_screen.jpg	5	83	0.50	0.09	Infinite Buffer
+1h15m21s_screen.jpg	5	85	0.90	0.43	Consumer with Infinikesuffifoducers
+1h16m01s_screen.jpg	5	86	0.81	0.28	A Incorrect Solution with Binary
+1h20m06s_screen.jpg	5	86	0.81	0.28	A Incorrect Solution with Binary
+1h20m32s_screen.jpg	5	86	0.79	0.24	A Incorrect Solution with Binary
+1h24m02s_screen.jpg	5	86	0.78	0.20	A Incorrect Solution with Binary
+1h24m24s_screen.jpg	5	86	0.76	0.23	A Incorrect Solution with Binary
+1h25m00s_screen.jpg	5	86	0.82	0.28	A Incorrect Solution with Binary
+1h26m59s_screen.jpg	5	86	0.79	0.25	A Incorrect Solution with Binary
+1h27m33s_screen.jpg	5	86	0.82	0.24	A Incorrect Solution with Binary
+1h27m49s_screen.jpg	5	86	0.79	0.26	A Incorrect Solution with Binary
+1h28m31s_screen.jpg	5	86	0.79	0.25	A Incorrect Solution with Binary
+1h30m05s_screen.jpg	5	86	0.80	0.26	A Incorrect Solution with Binary
+1h31m23s_screen.jpg	X		0.33	0.12	Consunsr
+1h33m05s_screen.jpg	5	86	0.30	0.08	Consumer
+1h33m45s_screen.jpg	5	86	0.30	0.10	Consumer
+1h34m53s_screen.jpg	5	88	1.00	0.02	A Correct Solution with Binary
+1h35m07s_screen.jpg	5	89	0.91	0.21	A Solution with General
+1h37m14s_screen.jpg	5	89	0.89	0.18	A Solution with General
+1h38m14s_screen.jpg	5	89	0.87	0.17	A Solution with General
+1h41m16s_screen.jpg	5	93	0.46	0.05	Finite Circular Buffer
+1h43m06s_screen.jpg	5	89	0.80	0.17	A Solution with General
+1h57m10s_screen.jpg	5	93	0.46	0.04	Finite Circular Buffer
+1h57m16s_screen.jpg	5	91	1.00	0.34	Producer with Finite Circular Buffer
+1h58m10s_screen.jpg	5	92	1.00	0.26	Consumer with Finite Circular Buffer
+1h58m30s_screen.jpg	5	93	0.84	0.22	A Solution with Semaphores
+2h13m40s_screen.jpg	5	94	1.00	0.63	Implementation of Semaphores
+2h14m34s_screen.jpg	5	95	0.94	0.46	Semaphore Implementation by Disabling
+2h16m12s_screen.jpg	5	96	0.92	0.32	Semaphore Implementation by the
+2h16m44s_screen.jpg	5	97	1.00	0.53	Semaphore Implementation Summary
+2h20m39s_screen.jpg	5	98	0.72	0.18	Barbershop Problem: Description (1)
+2h22m27s_screen.jpg	5	98	0.75	0.20	Barbershop Problem: Description (1)
+2h22m53s_screen.jpg	5	98	0.76	0.20	Barbershop Problem: Description (1)
+2h23m39s_screen.jpg	5	98	0.73	0.19	Barbershop Problem: Description (1)
+2h24m07s_screen.jpg	5	99	1.00	0.69	Barbershop Problem: Description (2)
+2h24m41s_screen.jpg	5	100	0.90	0.01	void customer()(
+2h29m32s_screen.jpg	5	102	0.85	0.00	void customer()(
+2h33m04s_screen.jpg	5	104	0.83	0.00	void customer()(
+2h33m22s_screen.jpg	5	102	0.83	0.00	void customer()(
+2h34m02s_screen.jpg	5	100	0.84	0.00	void customer()(
+2h34m38s_screen.jpg	5	104	0.82	0.00	void customer()(
+2h35m30s_screen.jpg	5	102	0.82	0.00	void customer()(
+2h35m42s_screen.jpg	5	104	0.85	0.00	void customer()(
+2h35m58s_screen.jpg	5	100	0.86	0.00	void customer() (
+2h36m19s_screen.jpg	5	102	0.95	0.08	void barber()(
+2h38m21s_screen.jpg	5	104	0.70	0.10	void customer()(
+2h38m29s_screen.jpg	5	104	0.72	0.08	void customer()(
+2h38m45s_screen.jpg	5	100	0.90	0.01	void customer()(
+2h38m55s_screen.jpg	5	117	1.00	0.36	wait/signal Operations
+2h39m03s_screen.jpg	5	126	1.00	0.25	Message Passing
+2h39m07s_screen.jpg	5	142	1.00	0.56	Readers/WritersProblem
+2h42m33s_screen.jpg	5	143	1.00	0.69	ComparisonwithOtherProblems
+2h42m39s_screen.jpg			0.00	0.00	
+2h42m47s_screen.jpg	X		0.00	0.00	本科课程评教提醒
+2h42m51s_screen.jpg	X		0.08	0.00	51015123596
+2h42m55s_screen.jpg	X		0.00	0.00	本科课程评教提醒
+2h47m00s_screen.jpg	X		0.12	0.00	智慧教学资源平台

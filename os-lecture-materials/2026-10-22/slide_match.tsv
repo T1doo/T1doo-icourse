@@ -1,0 +1,128 @@
+shot	chapter	page	score	margin	ocr_first_line
+0h00m00s_screen.jpg			0.00	0.00	
+0h02m39s_screen.jpg	5	142	1.00	0.00	Readers/WritersProblem
+0h03m23s_screen.jpg	5	142	1.00	0.56	Readers/WritersProblem
+0h04m29s_screen.jpg	5	143	1.00	0.69	ComparisonwithOtherProblems
+0h07m23s_screen.jpg	5	145	0.71	0.01	int readcount;
+0h09m18s_screen.jpg	5	144	1.00	0.62	Readers Have Priority
+0h09m40s_screen.jpg	5	145	0.76	0.02	int readcount,
+0h14m40s_screen.jpg	5	145	0.73	0.03	int readcount;
+0h15m03s_screen.jpg	5	145	0.73	0.03	int readcount;
+0h17m37s_screen.jpg	5	145	0.71	0.03	int readcount;
+0h18m01s_screen.jpg	5	147	0.71	0.00	int readcount;
+0h18m17s_screen.jpg	5	145	0.72	0.02	int readcount;
+0h20m35s_screen.jpg	5	146	1.00	0.60	Problemwiththe first solution
+0h20m47s_screen.jpg	5	147	0.74	0.17	int readcount,writecount;
+0h23m10s_screen.jpg	5	145	0.72	0.03	int readcount,
+0h23m28s_screen.jpg	5	146	1.00	0.60	Problemwiththe first solution
+0h24m50s_screen.jpg	5	147	0.73	0.17	int readcount,writecount;
+0h25m30s_screen.jpg	5	147	0.69	0.16	int readcount,writecount;
+0h28m22s_screen.jpg	5	147	0.59	0.15	int readcount,writecount;
+0h28m38s_screen.jpg	5	147	0.64	0.13	intreadcount,writecount;
+0h30m21s_screen.jpg	5	147	0.73	0.17	int readcount,writecount;
+0h30m33s_screen.jpg	5	147	0.75	0.17	int readcount,writecount;
+0h59m59s_screen.jpg			0.00	0.00	Monitors
+1h00m31s_screen.jpg	5	106	1.00	0.68	Monitors
+1h00m47s_screen.jpg	5	107	1.00	0.60	What are Monitors?
+1h02m51s_screen.jpg	5	108	1.00	0.61	Mutual Exclusion Enforced by the
+1h03m31s_screen.jpg	5	109	1.00	0.57	Mutual Exclusion Facility
+1h03m51s_screen.jpg	5	110	0.87	0.52	Mutual Exclusion Facility
+1h05m37s_screen.jpg	5	111	1.00	0.59	Condition Variables
+1h06m19s_screen.jpg	5	112	0.99	0.58	Condition Variables -Synchronization
+1h07m36s_screen.jpg	5	112	0.97	0.56	Condition Variables -Synchronization
+1h08m24s_screen.jpg	5	112	0.97	0.56	Condition Variables -Synchronization
+1h08m30s_screen.jpg	5	113	1.00	0.51	Condition Variables- Synchronization
+1h09m08s_screen.jpg	5	114	0.97	0.51	Condition Variables -Synchronization
+1h09m56s_screen.jpg	5	114	0.98	0.52	Condition Variables -Synchronization
+1h10m14s_screen.jpg	5	114	0.95	0.49	Condition Variables-Synchronization
+1h11m46s_screen.jpg	5	114	0.97	0.50	Condition Variables -Synchronization
+1h12m40s_screen.jpg	5	114	0.99	0.52	Condition Variables -Synchronization
+1h13m14s_screen.jpg	5	110	0.88	0.54	Mutual Exclusion Facility
+1h14m21s_screen.jpg	5	116	0.90	0.35	"cwaitoperation:
+1h15m17s_screen.jpg	5	115	0.99	0.35	Condition Variables -Synchronization
+1h15m53s_screen.jpg	5	115	0.99	0.35	Condition Variables -Synchronization
+1h16m05s_screen.jpg	5	115	0.99	0.35	Condition Variables-Synchronization
+1h17m29s_screen.jpg	5	116	0.86	0.33	cwaity operation:
+1h20m43s_screen.jpg	5	116	0.86	0.36	"cwaityoperation:
+1h21m05s_screen.jpg	5	116	0.89	0.35	"cwaityoperation:
+1h21m15s_screen.jpg	5	116	0.89	0.35	cwaity
+1h21m29s_screen.jpg	5	116	0.89	0.35	"cwaity
+1h23m14s_screen.jpg	5	116	0.86	0.31	wcwait
+1h23m36s_screen.jpg	5	116	0.89	0.35	cwaityoperation:
+1h23m50s_screen.jpg	5	116	0.89	0.37	cwaityoperation:
+1h24m24s_screen.jpg	5	116	0.89	0.35	"cwaity
+1h24m56s_screen.jpg	5	116	0.89	0.35	cwaity
+1h25m06s_screen.jpg	5	116	0.89	0.37	cwaity
+1h25m28s_screen.jpg	5	116	0.86	0.32	cwaityoperation:
+1h25m56s_screen.jpg	5	116	0.89	0.35	"cwaity
+1h26m20s_screen.jpg	5	116	0.86	0.34	cwaity operation:
+1h26m32s_screen.jpg	X		0.35	0.00	MONTTOR
+1h28m30s_screen.jpg	5	119	0.78	0.19	monitor boundedbuffer;
+1h34m45s_screen.jpg	5	125	0.93	0.14	void append(char x) (
+1h35m03s_screen.jpg	5	126	1.00	0.25	Message Passing
+1h35m15s_screen.jpg	5	126	1.00	0.25	Message Passing
+1h35m29s_screen.jpg	5	127	1.00	0.54	MessagePassing
+1h37m54s_screen.jpg	5	128	0.94	0.61	Two Primitives
+1h38m44s_screen.jpg	5	129	1.00	0.63	Design Issues Relating to Message-
+1h39m10s_screen.jpg	5	130	0.99	0.63	Synchronization (1)
+1h39m22s_screen.jpg	5	131	1.00	0.53	Synchronization(2)
+1h39m26s_screen.jpg	5	132	0.98	0.57	Addressing
+1h40m40s_screen.jpg	5	133	0.98	0.63	Direct Addressing-I
+1h41m40s_screen.jpg	5	133	0.98	0.63	DirectAddressing-I
+1h42m08s_screen.jpg	5	134	0.98	0.49	DirectAddressing-II
+1h43m38s_screen.jpg	5	135	1.00	0.68	IndirectAddressing-I
+1h45m25s_screen.jpg	5	119	0.76	0.19	monitor/boundedbufferp
+1h46m05s_screen.jpg	5	119	0.80	0.19	monitor/boundedbuffer)
+1h46m09s_screen.jpg	5	119	0.74	0.17	monitor/boundedbufferi
+1h47m37s_screen.jpg	5	135	1.00	0.68	Indirect Addressing-I
+1h54m10s_screen.jpg	5	135	1.00	0.68	Indirect Addressing-I
+1h54m20s_screen.jpg	5	135	1.00	0.68	Indirect Addressing-I
+1h59m37s_screen.jpg	X		0.48	0.22	Mailbot
+2h01m49s_screen.jpg	5	137	0.96	0.64	Indirect Addressing -II
+2h03m05s_screen.jpg	5	138	0.98	0.68	Message Buffering
+2h03m37s_screen.jpg	5	138	0.98	0.68	Message Buffering
+2h04m19s_screen.jpg	5	138	0.98	0.68	Message Buffering
+2h04m29s_screen.jpg	5	138	0.98	0.68	Message Buffering
+2h05m11s_screen.jpg	5	139	0.88	0.43	Mutual Exclusion Using Messages
+2h06m36s_screen.jpg	5	140	0.78	0.40	Solution to the Bounded-Buffer
+2h08m16s_screen.jpg	5	150	0.61	0.36	void reader(int i) (
+2h08m30s_screen.jpg	5	151	1.00	0.57	Summary (1)
+2h09m24s_screen.jpg	5	152	1.00	0.57	Summary (2)
+2h09m46s_screen.jpg	5	153	1.00	0.43	Summary (3)
+2h10m14s_screen.jpg			0.00	0.00	
+2h10m40s_screen.jpg	6	1	1.00	0.32	Concurrency:Deadlock
+2h10m52s_screen.jpg	6	2	1.00	0.33	Organization
+2h12m04s_screen.jpg	6	3	1.00	0.00	Principles of Deadlock
+2h12m10s_screen.jpg	6	4	1.00	0.41	Deadlock:The Definition
+2h13m17s_screen.jpg	6	4	1.00	0.41	Deadlock:The Definition
+2h13m29s_screen.jpg	6	4	1.00	0.41	Deadlock:The Definition
+2h14m49s_screen.jpg	6	49	0.78	0.06	(a) Deadlock possible
+2h14m57s_screen.jpg	5	6	0.27	0.00	Progress
+2h19m17s_screen.jpg	5	6	0.30	0.03	Progress
+2h19m35s_screen.jpg	5	6	0.33	0.01	Progress
+2h22m26s_screen.jpg	5	6	0.30	0.01	Progress
+2h23m28s_screen.jpg	5	6	0.30	0.01	Progress
+2h24m58s_screen.jpg	5	10	0.33	0.02	Progress
+2h25m54s_screen.jpg	6	8	1.00	0.58	Two Categories of Resources
+2h26m22s_screen.jpg	6	8	1.00	0.58	Two Categories of Resources
+2h26m30s_screen.jpg	6	8	0.99	0.62	Two Categories of Resources
+2h26m54s_screen.jpg	6	9	0.96	0.54	ReusableResources (l)
+2h27m34s_screen.jpg	6	10	1.00	0.51	Reusable Resources (2)
+2h29m27s_screen.jpg	6	11	0.98	0.46	Reusable Resources (3)
+2h31m31s_screen.jpg	6	12	0.97	0.54	Reusable Resources (4)
+2h32m31s_screen.jpg	6	13	0.97	0.48	Consumable Resources
+2h32m53s_screen.jpg	6	14	0.92	0.43	Consumable Resources Example of
+2h33m31s_screen.jpg	6	15	1.00	0.50	Necessary Conditions for
+2h35m21s_screen.jpg	6	15	1.00	0.50	Necessary Conditions for
+2h35m25s_screen.jpg	6	15	1.00	0.50	Necessary Conditions for
+2h35m42s_screen.jpg	6	16	1.00	0.58	Necessary Conditions for
+2h36m10s_screen.jpg	6	16	1.00	0.58	Necessary Conditions for
+2h36m36s_screen.jpg	6	16	0.99	0.57	Necessary Conditions for
+2h38m22s_screen.jpg	6	16	0.99	0.57	Necessary Conditions for
+2h38m32s_screen.jpg	6	16	0.99	0.57	Necessary Conditions for
+2h39m38s_screen.jpg	6	17	0.81	0.37	Necessary Conditions for
+2h39m44s_screen.jpg	6	18	0.88	0.52	Resource Allocation Graph (l)
+2h41m16s_screen.jpg	6	19	0.92	0.46	Resource Allocation Graph (2)
+2h43m39s_screen.jpg	6	19	0.93	0.47	Resource Allocation Graph (2)
+2h44m05s_screen.jpg	6	19	0.93	0.47	Resource Allocation Graph (2)
+2h45m39s_screen.jpg	X		0.14	0.00	智慧教学资源平台

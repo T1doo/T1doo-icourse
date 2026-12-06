@@ -1,0 +1,153 @@
+shot	chapter	page	score	margin	ocr_first_line
+0h00m01s_screen.jpg			0.00	0.00	
+0h02m59s_screen.jpg	7	82	0.91	0.00	Main Contents
+0h07m35s_screen.jpg	7	83	1.00	0.59	User's View of aProgram
+0h07m54s_screen.jpg	7	92	0.85	0.19	Trap: addressing
+0h10m40s_screen.jpg	X		0.53	0.03	16-bitlogicaladdress
+0h10m46s_screen.jpg	7	94	0.84	0.49	OKB
+0h11m24s_screen.jpg	7	94	0.83	0.49	AnotherMotivation
+0h12m44s_screen.jpg	7	94	0.82	0.49	OKB
+0h13m48s_screen.jpg	7	94	0.87	0.52	OKB
+0h14m00s_screen.jpg	7	94	0.82	0.48	OKB
+0h14m04s_screen.jpg	7	95	0.66	0.37	CKB
+0h17m11s_screen.jpg	7	96	0.99	0.60	DynamicGrowthof Segments
+0h18m07s_screen.jpg	7	96	0.98	0.59	DynamicGrowthofSegments
+0h18m19s_screen.jpg	7	96	0.98	0.59	DynamicGrowthof Segments
+0h18m27s_screen.jpg	7	95	0.66	0.37	OKB
+0h18m35s_screen.jpg	7	95	0.67	0.38	Placing Segments
+0h18m43s_screen.jpg	7	95	0.67	0.38	Size
+0h19m13s_screen.jpg	7	96	0.98	0.59	DynamicGrowthof Segments
+0h19m17s_screen.jpg	7	97	0.97	0.59	Dynamic Linking
+0h20m07s_screen.jpg	7	97	0.97	0.59	DynamicLinking
+0h20m19s_screen.jpg	7	97	0.98	0.61	DynamicLinking
+0h20m35s_screen.jpg	7	97	0.98	0.61	Dynamic Linking
+0h20m47s_screen.jpg	7	97	0.98	0.61	DynamicLinking
+0h21m01s_screen.jpg	7	98	0.90	0.46	Sharing
+0h22m47s_screen.jpg	7	98	0.91	0.48	Sharing
+0h24m44s_screen.jpg	7	98	0.92	0.47	Sharing
+0h24m54s_screen.jpg	7	99	0.88	0.58	Protection
+0h26m00s_screen.jpg	7	100	1.00	0.65	Fine-Grainedvs.Coarse-Grained
+0h26m34s_screen.jpg	8	77	0.88	0.00	Paging VS Segmentation
+0h29m00s_screen.jpg	7	102	1.00	0.33	Segmentation with Paging
+0h29m28s_screen.jpg	7	103	1.00	0.40	Basic Idea
+0h29m38s_screen.jpg	7	102	1.00	0.33	Segmentation with Paging
+0h29m44s_screen.jpg	7	103	1.00	0.40	Basic Idea
+0h30m50s_screen.jpg	7	104	1.00	0.57	Segment Table and Page Tables
+0h33m07s_screen.jpg	7	105	0.86	0.11	Logical address
+0h35m01s_screen.jpg			0.00	0.00	
+0h35m09s_screen.jpg	8	1	1.00	0.39	VirtualMemory（虚拟内存）
+0h35m47s_screen.jpg	8	2	1.00	0.62	Simple MemoryManagement
+0h36m43s_screen.jpg	8	3	1.00	0.63	Characteristics
+0h38m03s_screen.jpg	8	4	1.00	0.61	Characteristics
+0h39m52s_screen.jpg	8	5	0.94	0.53	The Breakthrough
+0h40m50s_screen.jpg	8	6	0.91	0.58	Virtual Memory
+0h42m38s_screen.jpg	8	7	1.00	0.43	ExecutionofaProgram(1)
+0h44m50s_screen.jpg	8	7	1.00	0.43	ExecutionofaProgram(1)
+0h45m16s_screen.jpg	8	8	0.97	0.54	ExecutionofaProgram(2)
+0h46m06s_screen.jpg	8	9	0.99	0.59	Advantages of Virtual Memory
+0h47m23s_screen.jpg	8	10	1.00	0.63	TypesofMemory
+0h47m27s_screen.jpg	8	11	1.00	0.39	Thrashing
+0h58m48s_screen.jpg	8	11	1.00	0.39	Thrashing
+0h59m04s_screen.jpg	8	11	1.00	0.39	Thrashing
+0h59m08s_screen.jpg	8	11	1.00	0.39	Thrashing
+0h59m30s_screen.jpg	8	11	1.00	0.39	Thrashing
+0h59m38s_screen.jpg	8	11	1.00	0.39	Thrashing
+1h00m14s_screen.jpg	8	12	0.98	0.62	IsVirtual MemoryPractical?
+1h01m20s_screen.jpg	8	13	1.00	0.64	Support Needed for Virtual Memory
+1h02m47s_screen.jpg	8	14	0.94	0.33	Contents
+1h03m03s_screen.jpg	8	15	1.00	0.39	Hardware and Control
+1h03m09s_screen.jpg	8	16	0.82	0.27	Address Translation
+1h04m25s_screen.jpg	8	17	0.99	0.58	PageTable Entry(1)
+1h06m07s_screen.jpg	8	18	1.00	0.66	Page Table Entry(2)
+1h11m20s_screen.jpg	8	18	1.00	0.66	Page Table Entry(2)
+1h11m38s_screen.jpg	8	18	0.99	0.65	Page Table Entry(2)
+1h12m04s_screen.jpg	8	19	1.00	0.55	PageTableEntry(3)
+1h12m44s_screen.jpg	8	18	0.99	0.65	Page Table Entry(2)
+1h12m52s_screen.jpg	8	19	1.00	0.55	PageTableEntry(3)
+1h13m04s_screen.jpg	8	20	1.00	0.53	Page TableEntry(4)
+1h13m48s_screen.jpg	8	20	1.00	0.53	PageTableEntry(4)
+1h14m04s_screen.jpg	8	20	0.99	0.53	PageTable Entry(4)
+1h14m22s_screen.jpg	8	20	1.00	0.53	PageTable Entry(4)
+1h15m00s_screen.jpg	8	20	1.00	0.53	PageTableEntry(4)
+1h15m06s_screen.jpg	8	21	0.64	0.34	Anx86PageTableEntry(PTE)
+1h16m08s_screen.jpg	8	22	0.40	0.02	Typical Memory Management Formats
+1h16m36s_screen.jpg	8	23	0.15	0.06	Ahardwareimplementation
+1h17m47s_screen.jpg	8	24	1.00	0.41	PageTableStructure(1)
+1h19m19s_screen.jpg	8	25	1.00	0.64	Page Table Structure (2)
+1h20m17s_screen.jpg	8	25	0.99	0.63	Page Table Structure (2)
+1h20m33s_screen.jpg	8	25	1.00	0.64	Page Table Structure (2)
+1h21m51s_screen.jpg	8	25	0.99	0.63	Page Table Structure (2)
+1h22m23s_screen.jpg	8	26	1.00	0.59	Page Table Structure (3)
+1h24m07s_screen.jpg	8	26	1.00	0.59	Page Table Structure (3)
+1h25m19s_screen.jpg	8	26	1.00	0.59	Page TableStructure (3)
+1h25m32s_screen.jpg	8	26	1.00	0.59	Page Table Structure (3)
+1h26m00s_screen.jpg	8	26	1.00	0.59	Page Table Structure (3)
+1h26m16s_screen.jpg	8	26	1.00	0.59	Page Table Structure (3)
+1h27m46s_screen.jpg	8	27	1.00	0.51	PageTable In Registers?
+1h28m30s_screen.jpg	8	27	0.99	0.50	PageTable In Registers?
+1h28m40s_screen.jpg	8	27	0.99	0.50	PageTable lnRegisters?
+1h29m04s_screen.jpg	8	28	1.00	0.62	Page Table Entirely in Main Memory?
+1h29m42s_screen.jpg	8	28	1.00	0.62	Page Table Entirelyin MainMemory?
+1h30m18s_screen.jpg	8	28	1.00	0.62	Page Table Entirely in Main Memory?
+1h30m36s_screen.jpg	8	29	0.87	0.53	Page Table for Sparse Address Space:
+1h33m16s_screen.jpg	8	30	0.69	0.29	Page Tablefor Sparse Address Space:
+1h34m55s_screen.jpg	8	31	1.00	0.65	Two-LevelPageTables (1)
+1h35m59s_screen.jpg	8	32	0.98	0.59	Two-Level Page Table(2)
+1h36m49s_screen.jpg	8	30	0.68	0.28	PageTablefor Sparse Address Space:
+1h36m59s_screen.jpg	8	30	0.68	0.28	Page Table for Sparse Address Space:
+1h37m43s_screen.jpg	8	32	0.97	0.57	Two-Level Page Table(2)
+1h38m29s_screen.jpg	8	33	0.64	0.24	Even though most of the middle regions of the address space is
+1h43m08s_screen.jpg	8	34	0.99	0.67	Two-Level Page Table
+1h44m12s_screen.jpg	8	33	0.62	0.25	Even though most of the middle regions of the address space is
+1h58m16s_screen.jpg	8	34	1.00	0.68	Two-Level PageTable
+1h59m46s_screen.jpg	8	34	0.99	0.67	Two-Level Page Table
+1h59m52s_screen.jpg	8	34	0.99	0.67	Two-Level Page Table
+2h00m10s_screen.jpg	8	34	0.98	0.66	Two-Level Page Table
+2h01m06s_screen.jpg	8	35	0.72	0.46	Two-Level Page Table:Detailed Example
+2h03m14s_screen.jpg	8	36	0.89	0.52	Two-Level PageTable:Detailed Example
+2h07m35s_screen.jpg	8	36	0.88	0.53	Two-Level Page Table:Detailed Example
+2h07m53s_screen.jpg	8	37	0.83	0.36	Two-Level PageTable:Detailed Example
+2h08m13s_screen.jpg	X		0.72	0.48	PageofPT (@PFN:100)
+2h09m37s_screen.jpg	8	25	0.29	0.06	Virtual Address
+2h11m27s_screen.jpg	X		0.39	0.06	Virtenl Addres
+2h11m33s_screen.jpg	8	40	0.92	0.58	Multi-Level Page Table:More Than Two Levels
+2h12m56s_screen.jpg	8	41	0.91	0.46	Multi-Level Page Table:More Than Two Levels
+2h13m18s_screen.jpg	8	41	0.86	0.44	Multi-Level Page Table:More Than Two Levels
+2h14m20s_screen.jpg	8	41	0.85	0.43	Multi-Level Page Table:More Than Two Levels
+2h15m18s_screen.jpg	8	42	0.83	0.41	Multi-Level Page Table:More Than Two Levels
+2h19m02s_screen.jpg	8	44	1.00	0.60	How about multilevel page table for
+2h19m48s_screen.jpg	8	44	1.00	0.60	How about multilevel page table for
+2h20m13s_screen.jpg	8	44	1.00	0.60	How about multilevel page table for
+2h20m17s_screen.jpg	8	45	1.00	0.69	InvertedPage Tables(1)
+2h20m45s_screen.jpg	8	46	0.99	0.60	Inverted PageTable(2)
+2h21m45s_screen.jpg	8	46	1.00	0.61	Inverted PageTable(2)
+2h22m09s_screen.jpg	8	46	1.00	0.61	Inverted PageTable(2)
+2h22m41s_screen.jpg	8	47	0.93	0.54	Inverted Page Table (3)
+2h25m21s_screen.jpg	8	47	0.94	0.54	Inverted Page Table (3)
+2h25m29s_screen.jpg	8	47	0.92	0.53	Inverted Page Table (3)
+2h25m43s_screen.jpg	8	47	0.93	0.53	Inverted Page Table (3)
+2h26m51s_screen.jpg	8	48	1.00	0.58	Inverted Page Table (4)
+2h27m58s_screen.jpg	8	46	0.53	0.01	VirtualAddress
+2h28m18s_screen.jpg	8	50	0.89	0.04	virtual address
+2h28m40s_screen.jpg	8	50	0.89	0.04	virtual address
+2h28m54s_screen.jpg	8	51	1.00	0.59	Translation Lookaside Buffer
+2h29m58s_screen.jpg	8	51	0.99	0.58	Translation Lookaside Buffer
+2h30m06s_screen.jpg	8	51	1.00	0.59	Translation Lookaside Buffer
+2h31m00s_screen.jpg	8	51	1.00	0.59	Translation Lookaside Buffer
+2h31m08s_screen.jpg	8	51	1.00	0.59	Translation Lookaside Buffer
+2h31m42s_screen.jpg	8	52	0.96	0.41	Each entry in TLB maps avirtual page to a
+2h32m14s_screen.jpg	8	53	1.00	0.62	Translation Lookaside Buffer
+2h33m50s_screen.jpg	8	53	0.99	0.61	Translation Lookaside Buffer
+2h34m10s_screen.jpg	8	53	1.00	0.62	Translation Lookaside Buffer
+2h34m30s_screen.jpg	8	54	0.47	0.19	Start
+2h37m59s_screen.jpg	8	59	0.35	0.06	Translation Lookaside Buffer
+2h40m51s_screen.jpg	8	26	0.40	0.07	Main Memory
+2h41m05s_screen.jpg	8	57	1.00	0.48	Translation Lookaside Buffer (3)
+2h41m17s_screen.jpg	8	60	0.98	0.55	TranslationLookaside Buffer(TLB)
+2h42m31s_screen.jpg	8	61	1.00	0.62	TranslationLookaside Buffer(TLB)
+2h45m12s_screen.jpg	8	62	0.80	0.37	TranslationLookasideBuffer(TLB)
+2h45m30s_screen.jpg			0.00	0.00	
+2h45m36s_screen.jpg	X		0.09	0.00	Cdanedu.cn
+2h45m44s_screen.jpg	X		0.06	0.00	意教学资源平台
+2h46m04s_screen.jpg			0.00	0.00	
+2h48m06s_screen.jpg	X		0.10	0.00	智慧教学资源平台

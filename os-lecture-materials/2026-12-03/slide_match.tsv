@@ -1,0 +1,128 @@
+shot	chapter	page	score	margin	ocr_first_line
+0h00m00s_screen.jpg			0.00	0.00	
+0h01m43s_screen.jpg	8	135	0.99	0.57	Resident Set Management (l)
+0h02m49s_screen.jpg	8	142	0.99	0.65	Working Set Strategy (1)
+0h03m37s_screen.jpg	8	142	0.97	0.63	Working Set Strategy (1)
+0h04m19s_screen.jpg	8	146	1.00	0.53	Working Set Strategy (3)
+0h05m41s_screen.jpg	8	147	1.00	0.64	Working Set Strategy (4)
+0h13m48s_screen.jpg	8	148	0.99	0.51	Working Set Strategy (5)
+0h15m30s_screen.jpg	8	149	0.99	0.59	Page Fault Frequency Algorithm (l)
+0h17m08s_screen.jpg	8	150	0.99	0.62	Page Fault Frequency Algorithm (2)
+0h19m31s_screen.jpg	8	151	0.97	0.56	Page Fault Frequency Algorithm (3)
+0h20m01s_screen.jpg	8	152	1.00	0.68	Page Fault Frequency Algorithm (4)
+0h23m05s_screen.jpg	8	153	0.98	0.49	Variable-Interval Sampled Working Set (l)
+0h24m07s_screen.jpg	8	154	1.00	0.63	Variable-Interval Sampled Working Set (2)
+0h25m34s_screen.jpg	8	155	1.00	0.47	Variable-Interval Sampled Working Set (3)
+0h26m46s_screen.jpg	8	156	0.96	0.54	Variable-Interval Sampled Working Set (4)
+0h27m26s_screen.jpg	8	156	1.00	0.57	Variable-Interval Sampled Working Set (4)
+0h27m30s_screen.jpg	8	156	1.00	0.57	Variable-Interval Sampled Working Set (4)
+0h28m02s_screen.jpg	8	156	1.00	0.57	Variable-Interval Sampled Working Set (4)
+0h29m10s_screen.jpg	8	157	1.00	0.64	Variable-Interval Sampled Working Set (5)
+0h29m24s_screen.jpg	8	145	1.00	0.50	Working SetSize
+0h30m39s_screen.jpg	8	158	0.99	0.66	Cleaning Policy (l)
+0h32m35s_screen.jpg	8	158	1.00	0.67	Cleaning Policy (1)
+0h32m39s_screen.jpg	8	158	1.00	0.67	Cleaning Policy (1)
+0h32m55s_screen.jpg	8	159	1.00	0.64	Cleaning Policy (2)
+0h33m55s_screen.jpg	8	160	1.00	0.62	Cleaning Policy (3)
+0h34m11s_screen.jpg	8	161	0.97	0.57	Load Control (l)
+0h35m29s_screen.jpg	8	162	0.94	0.09	Load Control (2)
+0h35m45s_screen.jpg	8	162	0.94	0.34	Load Control (2)
+0h36m07s_screen.jpg	8	162	0.92	0.44	Load Control (2)
+0h37m04s_screen.jpg	8	164	1.00	0.56	Load Control (4)
+0h38m02s_screen.jpg	8	165	1.00	0.65	Load Control (5)
+0h38m08s_screen.jpg	8	166	1.00	0.68	Load Control (6)
+0h38m12s_screen.jpg	8	165	1.00	0.65	Load Control (5)
+0h39m24s_screen.jpg	8	166	1.00	0.68	Load Control (6)
+0h44m33s_screen.jpg	8	168	1.00	0.59	When OSGets Involved?
+0h44m39s_screen.jpg			0.00	0.00	
+0h45m03s_screen.jpg	2	81	0.62	0.00	File Management
+0h45m35s_screen.jpg	5	111	0.19	0.00	Introduction
+0h45m39s_screen.jpg	5	111	0.22	0.04	Introduction
+0h45m43s_screen.jpg	5	111	0.19	0.00	Introduction
+0h46m31s_screen.jpg	5	111	0.22	0.04	Introduction
+0h51m50s_screen.jpg	5	111	0.24	0.03	Introduction
+0h52m22s_screen.jpg			0.00	0.00	File Protection
+0h52m46s_screen.jpg	5	111	0.22	0.04	Introduction
+0h57m43s_screen.jpg	5	111	0.14	0.01	Introduction
+0h58m19s_screen.jpg	5	111	0.20	0.01	Introduction
+1h00m15s_screen.jpg	5	111	0.23	0.04	Introduction
+1h00m54s_screen.jpg	5	111	0.19	0.01	Introduction
+1h01m50s_screen.jpg	5	111	0.19	0.01	Introduction
+1h02m16s_screen.jpg	X		0.43	0.03	What isafile?
+1h03m38s_screen.jpg	X		0.41	0.01	FileNaming (1)
+1h04m34s_screen.jpg	X		0.29	0.00	FileNaming(2)
+1h06m13s_screen.jpg	X		0.30	0.04	TwoTypes of Files
+1h06m27s_screen.jpg	X		0.30	0.00	Low-Level Byte-Stream Files
+1h08m59s_screen.jpg	X		0.30	0.00	Stream-Block Translation
+1h11m25s_screen.jpg	X		0.30	0.00	Stream-Block Translation
+1h11m59s_screen.jpg	X		0.30	0.00	Stream-BlockTranslation
+1h12m03s_screen.jpg	X		0.30	0.01	Low-LevelByte-StreamFiles
+1h13m34s_screen.jpg			0.30	0.01	Structured Files
+1h16m42s_screen.jpg			0.29	0.00	Structured Files
+1h17m40s_screen.jpg			0.30	0.01	Structured Files
+1h19m27s_screen.jpg			0.36	0.01	Structured Sequential Files
+1h20m37s_screen.jpg			0.31	0.00	Structured Sequential Files
+1h21m35s_screen.jpg			0.00	0.00	FileAccess
+1h21m43s_screen.jpg			0.32	0.01	TwoKindsof FileAccess
+1h22m35s_screen.jpg	5	5	0.26	0.01	TwoKindsof FileAccess
+1h23m03s_screen.jpg	5	5	0.26	0.01	Two Kindsof FileAccess
+1h24m08s_screen.jpg	5	5	0.26	0.01	Two Kindsof FileAccess
+1h24m36s_screen.jpg	5	5	0.30	0.03	SequentialAccess
+1h25m30s_screen.jpg	5	5	0.46	0.00	Sequential-Access File
+1h25m44s_screen.jpg	X		0.34	0.00	Direct(orRelative)Access
+1h26m38s_screen.jpg	X		0.38	0.05	Direct(orRelative)Access
+1h27m28s_screen.jpg	X		0.40	0.05	Simulation of Sequential Access on a
+1h28m52s_screen.jpg	5	5	0.30	0.01	OtherAccessMethods
+1h29m44s_screen.jpg			0.35	0.01	OtherAccessMethods
+1h29m58s_screen.jpg			0.35	0.01	OtherAccessMethods
+1h30m07s_screen.jpg	X		0.31	0.00	Example of Index and Relative Files
+1h32m45s_screen.jpg	X		0.65	0.00	File Directories
+1h32m59s_screen.jpg	2	83	0.32	0.01	Contents of File Directories
+1h35m53s_screen.jpg	8	17	0.21	0.03	Information ina File Directory(1)
+1h37m34s_screen.jpg	3	55	0.29	0.02	Information inaFile Directory(2)
+1h38m32s_screen.jpg	2	81	0.46	0.06	Directory Structure
+1h39m12s_screen.jpg	X		0.34	0.00	Logical Structure of a Directory
+1h39m38s_screen.jpg	X		0.31	0.01	Single-Level Directory-I
+1h40m18s_screen.jpg	X		0.31	0.01	Single-LevelDirectory-I
+1h40m30s_screen.jpg	X		0.31	0.01	Single-LevelDirectory-I
+1h43m07s_screen.jpg	X		0.31	0.01	Single-Level Directory-l
+1h43m37s_screen.jpg	X		0.31	0.01	Single-Level Directory-I
+1h56m35s_screen.jpg	X		0.42	0.02	Single-Level Directory-ll
+1h57m25s_screen.jpg	X		0.43	0.07	Two-level Directory-I
+1h58m07s_screen.jpg	X		0.43	0.06	Two-levelDirectory-I
+1h58m13s_screen.jpg	X		0.43	0.06	Two-levelDirectory-l
+1h58m19s_screen.jpg	X		0.43	0.06	Two-levelDirectory-I
+1h58m33s_screen.jpg	X		0.39	0.06	Two-level Directory-ll
+1h58m53s_screen.jpg	X		0.38	0.00	Two-level Directory - Ill
+1h59m23s_screen.jpg	3	56	0.24	0.01	Tree-Structured Directories-I
+2h00m12s_screen.jpg	X		0.50	0.05	---Root directory
+2h01m02s_screen.jpg	3	56	0.23	0.02	Tree-Structured Directory-ll
+2h02m20s_screen.jpg	3	56	0.21	0.01	Tree-Structured Directory-I
+2h04m06s_screen.jpg	X		0.30	0.00	AbsolutePathName
+2h06m27s_screen.jpg	X		0.32	0.02	RelativePathName
+2h09m19s_screen.jpg	X		0.31	0.00	Acyclic-GraphDirectories(1)
+2h11m03s_screen.jpg	X		0.36	0.02	---Rootdirectory
+2h12m16s_screen.jpg	X		0.31	0.02	Acyclic-Graph Directories-Il
+2h13m16s_screen.jpg	X		0.31	0.02	Acyclic-Graph Directories-Il
+2h13m48s_screen.jpg	X		0.31	0.02	Acyclic-Graph Directories-Il
+2h18m55s_screen.jpg	X		0.32	0.01	HardLinking
+2h20m35s_screen.jpg			0.32	0.00	An Exampleof Hard Linking and Its problem
+2h22m29s_screen.jpg			0.35	0.04	Limitations of Hard Linking
+2h25m14s_screen.jpg	X		0.30	0.00	Acyclic-Graph Directories-Il
+2h26m14s_screen.jpg	X		0.30	0.01	Acyclic-GraphDirectories-ll
+2h27m44s_screen.jpg			0.32	0.00	Problem with SymbolicLinks
+2h30m45s_screen.jpg			0.41	0.02	AdvantagewithSymbolicLinks
+2h32m43s_screen.jpg			0.41	0.02	AdvantagewithSymbolicLinks
+2h32m57s_screen.jpg			0.41	0.02	AdvantagewithSymbolicLinks
+2h34m13s_screen.jpg	X		0.25	0.02	Hard Links
+2h36m40s_screen.jpg	X		0.25	0.02	Hard Links
+2h38m06s_screen.jpg	X		0.30	0.01	SymbolicLinks
+2h39m14s_screen.jpg	X		0.22	0.03	SymbolicLinks
+2h40m34s_screen.jpg	X		0.30	0.01	SymbolicLinks
+2h41m12s_screen.jpg			0.37	0.01	DirectoryImplementation
+2h41m51s_screen.jpg			0.00	0.00	
+2h42m01s_screen.jpg	X		0.12	0.00	智慧教学资源平台
+2h42m05s_screen.jpg	X		0.00	0.00	本科课程评教提醒
+2h42m09s_screen.jpg	X		0.00	0.00	本科课程评敏提醒
+2h42m25s_screen.jpg			0.00	0.00	
+2h42m31s_screen.jpg	X		0.11	0.00	智慧教学资源平台

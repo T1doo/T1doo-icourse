@@ -1,0 +1,120 @@
+shot	chapter	page	score	margin	ocr_first_line
+0h00m03s_screen.jpg	X		0.03	0.00	本科课程评教掘醒
+0h01m43s_screen.jpg			0.00	0.00	
+0h01m47s_screen.jpg	X		0.07	0.01	Var(o/-) = Var(a/)
+0h02m37s_screen.jpg			0.00	0.00	
+0h02m43s_screen.jpg	X		0.07	0.00	Var(oltl) = Var(ol)
+0h03m05s_screen.jpg			0.00	0.00	
+0h03m25s_screen.jpg	9	1	1.00	0.32	Uniprocessor Scheduling
+0h03m33s_screen.jpg	9	3	1.00	0.63	Organizations
+0h04m31s_screen.jpg	9	17	1.00	0.64	Process Behavior
+0h04m47s_screen.jpg	9	33	0.98	0.59	ProcessSchedulingExample
+0h04m55s_screen.jpg	9	34	1.00	0.56	First-Come-First-Served (1)
+0h06m25s_screen.jpg	9	35	1.00	0.66	First-Come-First-Served(2)
+0h09m32s_screen.jpg	9	35	0.31	0.04	First-Come-First-Served(3)
+0h12m32s_screen.jpg	9	37	0.48	0.10	First-Come-First-Served
+0h14m00s_screen.jpg	9	37	0.48	0.11	First-Come-First-Served
+0h14m18s_screen.jpg	9	37	0.47	0.10	First-Come-First-Served
+0h14m30s_screen.jpg	9	37	0.47	0.09	First-Come-First-Served
+0h14m46s_screen.jpg	9	37	0.48	0.11	First-Come-First-Served
+0h15m42s_screen.jpg	9	38	0.95	0.57	First-Come-First-Served
+0h19m15s_screen.jpg	9	39	1.00	0.66	First-Come-First-Served(5)
+0h20m01s_screen.jpg	9	40	1.00	0.64	Round-Robin轮转(1)
+0h23m45s_screen.jpg	9	41	1.00	0.70	Round-Robin(2)
+0h25m30s_screen.jpg	9	41	0.98	0.68	Round-Robin(2)
+0h26m10s_screen.jpg	9	41	0.99	0.69	Round-Robin(2)
+0h26m28s_screen.jpg	9	41	0.99	0.69	Round-Robin(2)
+0h27m14s_screen.jpg	9	42	0.13	0.06	Round-Robin (3)
+0h31m36s_screen.jpg	9	42	0.14	0.01	Round-Robin (3)
+0h32m18s_screen.jpg	9	42	0.14	0.06	Round-Robin(3)
+0h34m53s_screen.jpg	9	44	0.89	0.56	Round Robin(5)
+0h35m25s_screen.jpg	9	44	0.86	0.54	Round Robin(5)
+0h35m41s_screen.jpg	9	44	0.89	0.56	Round Robin(5)
+0h39m39s_screen.jpg	9	46	0.97	0.58	Round Robin
+0h40m47s_screen.jpg	9	45	0.84	0.56	RoundRobin(6)
+0h40m53s_screen.jpg	9	47	0.98	0.67	RoundRobin(7)
+0h42m06s_screen.jpg	9	47	0.99	0.68	RoundRobin(7)
+0h42m24s_screen.jpg	9	47	0.98	0.67	RoundRobin(7)
+0h42m32s_screen.jpg	9	47	0.98	0.67	RoundRobin(7)
+0h43m36s_screen.jpg	X		0.30	0.00	Timcout
+0h45m50s_screen.jpg	9	45	0.83	0.56	RoundRobin(6)
+0h46m02s_screen.jpg	9	47	0.25	0.01	Ready
+0h46m08s_screen.jpg	9	42	0.13	0.03	Round-Robin (3)
+0h57m44s_screen.jpg	9	47	0.99	0.68	RoundRobin(7)
+0h58m22s_screen.jpg	X		0.24	0.06	Timeoul
+0h58m26s_screen.jpg	9	49	1.00	0.53	(Nonpreemptive)ShortestProcessNext(1)
+1h00m30s_screen.jpg	9	51	0.44	0.08	(Nonpreemptive)ShortestProcessNext(2)
+1h02m28s_screen.jpg	9	35	0.37	0.05	First-Come-First-Served(3)
+1h02m42s_screen.jpg	9	51	0.46	0.11	(Nonpreemptive)ShortestProcessNext(2)
+1h04m06s_screen.jpg	9	51	0.42	0.04	(Nonpreemptive)ShortestProcess Next(2)
+1h04m28s_screen.jpg	9	51	0.44	0.08	(Nonpreemptive)ShortestProcess Next(2)
+1h05m55s_screen.jpg	9	51	0.99	0.70	(Nonpreemptive)ShortestProcessNext(3)
+1h07m13s_screen.jpg	9	52	1.00	0.62	(Nonpreemptive)ShortestProcessNext(4)
+1h09m43s_screen.jpg	9	52	1.00	0.62	(Nonpreemptive)ShortestProcessNext(4)
+1h09m49s_screen.jpg	9	52	1.00	0.62	(Nonpreemptive)ShortestProcessNext(4)
+1h10m01s_screen.jpg	9	53	1.00	0.65	(Nonpreemptive)ShortestProcessNext(5)
+1h11m23s_screen.jpg	9	54	0.97	0.63	Thesimplest calculation:S+!
+1h11m31s_screen.jpg	9	55	0.89	0.58	Exponentialaveraging（指数平均法）：acommontechniquefor
+1h11m37s_screen.jpg	9	54	0.97	0.64	Thesimplestcalculation:
+1h11m53s_screen.jpg	9	55	0.89	0.58	Exponentialaveraging(指数平均法）：acommontechniquefor
+1h12m15s_screen.jpg	9	58	1.00	0.66	Shortest Remaining Time (1)
+1h12m55s_screen.jpg	9	58	1.00	0.66	Shortest Remaining Time (1)
+1h13m05s_screen.jpg	9	58	1.00	0.66	Shortest Remaining Time (1)
+1h14m04s_screen.jpg	9	58	1.00	0.66	ShortestRemaining Time (1)
+1h14m42s_screen.jpg	9	58	1.00	0.66	Shortest Remaining Time (1)
+1h16m56s_screen.jpg	9	58	1.00	0.66	Shortest Remaining Time (1)
+1h17m18s_screen.jpg	9	58	1.00	0.66	Shortest Remaining Time (1)
+1h18m12s_screen.jpg	9	59	0.64	0.26	ShortestRemainingTime(2)
+1h22m37s_screen.jpg	9	58	1.00	0.66	Shortest Remaining Time (1)
+1h22m41s_screen.jpg	9	60	0.99	0.62	Highest ResponseRatio Next(1)
+1h22m47s_screen.jpg	9	58	1.00	0.66	Shortest Remaining Time (1)
+1h23m01s_screen.jpg	9	59	0.61	0.25	ShortestRemaining Time(2)
+1h23m29s_screen.jpg	9	60	0.98	0.62	Highest ResponseRatio Next(1)
+1h30m11s_screen.jpg	9	60	0.44	0.07	Highest Response Ratio Next (2)
+1h30m56s_screen.jpg	9	60	0.46	0.08	Highest Response Ratio Next (2)
+1h32m36s_screen.jpg	9	60	0.40	0.06	Highest Response Ratio Next(2)
+1h33m06s_screen.jpg	9	60	0.43	0.06	Highest Response Ratio Next (2)
+1h33m12s_screen.jpg	9	62	1.00	0.65	HighestResponseRatio Next(3)
+1h36m38s_screen.jpg	9	62	1.00	0.66	Highest Response Ratio Next(3)
+1h36m50s_screen.jpg	9	62	1.00	0.66	Highest Response Ratio Next(3)
+1h37m10s_screen.jpg	9	63	1.00	0.47	MultilevelQueue (MLQ)Scheduling
+1h38m41s_screen.jpg	9	64	1.00	0.57	MultilevelQueue(MLQ)Scheduling
+1h41m43s_screen.jpg	9	65	0.97	0.44	MultilevelQueue(MLQ)Scheduling
+1h43m11s_screen.jpg	9	67	1.00	0.71	Multi-Level FeedbackQueue
+1h59m53s_screen.jpg	9	68	1.00	0.71	Multi-LevelFeedbackQueue
+2h01m47s_screen.jpg	9	69	0.99	0.60	TheUnderlying ldea
+2h03m06s_screen.jpg	9	70	0.99	0.61	Multi-LevelFeedbackQueue
+2h04m54s_screen.jpg	9	70	0.98	0.61	Multi-Level FeedbackQueue
+2h05m00s_screen.jpg	9	70	0.99	0.61	Multi-Level FeedbackQueue
+2h05m44s_screen.jpg	X		0.55	0.02	Reicase
+2h06m34s_screen.jpg	9	72	1.00	0.67	Multi-Level FeedbackQueue
+2h09m14s_screen.jpg	9	73	0.99	0.64	Multi-Level FeedbackQueue
+2h10m14s_screen.jpg	9	73	0.99	0.64	Multi-Level FeedbackQueue
+2h10m50s_screen.jpg	9	73	0.99	0.64	Multi-Level FeedbackQueue
+2h13m23s_screen.jpg	9	73	1.00	0.64	Multi-Level FeedbackQueue
+2h13m35s_screen.jpg	9	73	0.99	0.64	Multi-Level FeedbackQueue
+2h13m57s_screen.jpg	9	73	0.99	0.64	Multi-Level FeedbackQueue
+2h14m25s_screen.jpg	9	73	0.99	0.64	Multi-LevelFeedbackQueue
+2h14m39s_screen.jpg	9	74	0.94	0.20	Multi-Level FeedbackQueue
+2h18m51s_screen.jpg	9	74	0.95	0.37	Multi-LevelFeedbackQueue
+2h19m07s_screen.jpg	9	75	1.00	0.57	Multi-Level FeedbackQueue
+2h24m34s_screen.jpg	9	31	0.27	0.01	w=timespentin system sofar,waiting and executing
+2h24m38s_screen.jpg	9	77	1.00	0.67	Fair-Share Scheduling
+2h25m12s_screen.jpg	9	77	1.00	0.67	Fair-Share Scheduling
+2h25m30s_screen.jpg	9	77	1.00	0.67	Fair-Share Scheduling
+2h25m46s_screen.jpg	9	77	1.00	0.67	Fair-Share Scheduling
+2h26m00s_screen.jpg	9	77	1.00	0.67	Fair-Share Scheduling
+2h26m54s_screen.jpg	9	78	1.00	0.54	LotteryScheduling
+2h28m11s_screen.jpg	9	79	1.00	0.70	LotteryScheduling
+2h29m43s_screen.jpg	9	80	0.78	0.41	LotteryScheduling
+2h30m37s_screen.jpg	9	81	0.84	0.53	LotteryScheduling
+2h32m17s_screen.jpg	9	82	0.40	0.11	Lottery Scheduling
+2h32m53s_screen.jpg	9	83	0.83	0.53	Stride Scheduling
+2h35m27s_screen.jpg	9	84	0.64	0.36	StrideScheduling
+2h37m44s_screen.jpg	9	85	0.99	0.65	Fair-Share Scheduling
+2h41m18s_screen.jpg			0.00	0.00	
+2h41m40s_screen.jpg			0.00	0.00	
+2h41m44s_screen.jpg	X		0.13	0.00	帽慧教学室源平台
+2h41m48s_screen.jpg	X		0.00	0.00	本科课程评教提醒
+2h45m51s_screen.jpg	X		0.12	0.00	智慧教学资源平台
+2h45m57s_screen.jpg	X		0.00	0.00	本科课程评教提醒

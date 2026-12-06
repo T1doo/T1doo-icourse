@@ -1,0 +1,124 @@
+shot	chapter	page	score	margin	ocr_first_line
+0h00m00s_screen.jpg	4	53	0.92	0.00	Organization
+0h04m41s_screen.jpg	4	53	0.92	0.00	Organization
+0h04m45s_screen.jpg	4	53	0.92	0.00	Organization
+0h04m53s_screen.jpg	4	53	0.92	0.00	Organization
+0h05m05s_screen.jpg	4	53	0.92	0.00	Organization
+0h13m09s_screen.jpg	4	49	0.98	0.63	ThreadLibrary
+0h13m50s_screen.jpg	4	50	1.00	0.68	Main Thread Libraries
+0h14m58s_screen.jpg	4	51	0.76	0.24	int sum;
+0h18m20s_screen.jpg	4	52	0.79	0.40	DWORD WINAPI Summation(LPVOID Param)(
+0h20m08s_screen.jpg	4	53	0.92	0.00	Organization
+0h20m22s_screen.jpg	4	54	1.00	0.47	Threading Issues
+0h20m30s_screen.jpg	4	56	0.23	0.05	Copy-On-Write
+0h20m36s_screen.jpg	4	54	1.00	0.47	Threading Issues
+0h21m46s_screen.jpg	4	56	0.23	0.03	Copy-On-Write
+0h25m14s_screen.jpg	4	57	1.00	0.60	Thefork()SystemCall
+0h26m24s_screen.jpg	4	58	1.00	0.66	ThreadCancellation
+0h28m55s_screen.jpg	4	59	1.00	0.65	ThreadCancellation
+0h30m21s_screen.jpg	4	59	1.00	0.65	Thread Cancellation
+0h31m09s_screen.jpg	4	60	0.65	0.31	Thread Cancellation
+0h32m13s_screen.jpg	4	64	0.24	0.00	Signal
+0h32m57s_screen.jpg	4	64	0.22	0.01	Signal
+0h33m17s_screen.jpg	4	64	0.24	0.01	Signal
+0h33m21s_screen.jpg	4	64	0.39	0.07	Signal Handling
+0h33m33s_screen.jpg	X		0.70	0.51	Winclude <signaLh>
+0h33m37s_screen.jpg	4	64	0.98	0.68	Signal Handling
+0h34m53s_screen.jpg	4	65	1.00	0.59	Signal Handling
+0h35m51s_screen.jpg	4	66	0.93	0.59	Thread Pools
+0h37m11s_screen.jpg	4	67	1.00	0.63	ThreadPools
+0h37m27s_screen.jpg	4	67	1.00	0.63	ThreadPools
+0h37m45s_screen.jpg	4	67	1.00	0.63	ThreadPools
+0h37m55s_screen.jpg	4	67	1.00	0.63	ThreadPools
+0h38m03s_screen.jpg	4	67	1.00	0.63	ThreadPools
+0h38m29s_screen.jpg	4	68	1.00	0.67	SchedulerActivation(1)
+0h38m41s_screen.jpg	4	67	1.00	0.63	ThreadPools
+0h38m49s_screen.jpg	4	65	1.00	0.59	Signal Handling
+0h38m59s_screen.jpg	4	60	0.63	0.30	Thread Cancellation
+0h39m09s_screen.jpg	4	56	0.23	0.05	Copy-On-Write
+0h39m13s_screen.jpg	4	56	0.23	0.03	Copy-On-Write
+0h45m18s_screen.jpg			0.00	0.00	
+0h45m56s_screen.jpg	5	1	1.00	0.32	Concurrency: Mutual Exclusion and
+0h48m20s_screen.jpg	5	1	1.00	0.32	Concurrency: Mutual Exclusion and
+0h48m34s_screen.jpg	5	1	1.00	0.32	Concurrency: Mutual Exclusion and
+0h48m38s_screen.jpg	5	1	1.00	0.32	Concurrency: Mutual Exclusion and
+0h48m44s_screen.jpg	5	1	1.00	0.32	Concurrency: Mutual Exclusion and
+0h56m47s_screen.jpg	5	2	1.00	0.59	Management of Processes and Threads
+0h58m15s_screen.jpg	5	3	0.99	0.53	IndependentProcesses
+1h00m15s_screen.jpg	5	4	0.98	0.57	Cooperating Processes
+1h00m37s_screen.jpg	5	4	1.00	0.51	Cooperating Processes
+1h03m05s_screen.jpg	5	5	1.00	0.60	Key Terms Related to Concurrency (1)
+1h05m03s_screen.jpg	5	5	1.00	0.60	KeyTerms Related to Concurrency (1)
+1h05m35s_screen.jpg	5	5	1.00	0.60	Key Terms Related to Concurrency (1)
+1h07m20s_screen.jpg	5	6	1.00	0.59	Key Terms Related to Concurrency (2)
+1h08m06s_screen.jpg	5	7	1.00	0.53	RaceCondition（竞态情形）
+1h08m46s_screen.jpg	5	8	0.74	0.43	TheClassic Example:CounterIncrement
+1h10m40s_screen.jpg	5	9	1.00	0.71	Why Race Conditions Matter?
+1h12m16s_screen.jpg	5	10	0.94	0.42	Critical Section
+1h13m04s_screen.jpg	5	11	0.85	0.39	Example:Critical Section
+1h13m18s_screen.jpg	5	11	0.85	0.39	Example:Critical Section
+1h13m46s_screen.jpg			0.00	0.00	Example:Deadlock
+1h15m12s_screen.jpg	5	13	1.00	0.07	Example:Starvation
+1h15m42s_screen.jpg	5	13	1.00	0.07	Example:Starvation
+1h16m30s_screen.jpg	5	13	1.00	0.07	Example:Starvation
+1h18m07s_screen.jpg			0.00	0.00	
+1h19m11s_screen.jpg			0.00	0.00	Example:LiveLock
+1h19m37s_screen.jpg	5	16	1.00	0.55	Design Issues for Concurrency
+1h26m22s_screen.jpg	5	18	1.00	0.65	Difficulties with Concurrency
+1h27m32s_screen.jpg	5	19	0.96	0.53	ASimpleExample
+1h28m12s_screen.jpg	5	19	0.96	0.53	ASimpleExample
+1h29m20s_screen.jpg	5	21	1.00	0.63	ASimpleExample
+1h31m10s_screen.jpg	5	22	0.71	0.03	Example:Insertion into a linked list
+1h33m33s_screen.jpg	5	22	0.71	0.04	Example:Insertion into a linked list
+1h33m59s_screen.jpg	5	23	0.69	0.03	Example:Insertion into a linked list
+1h34m39s_screen.jpg	5	23	0.68	0.04	Example:Insertion into a linked list
+1h35m59s_screen.jpg	5	24	0.99	0.59	Operating System Concerns
+1h36m03s_screen.jpg	5	25	1.00	0.55	TypesofProcessInteraction
+1h36m35s_screen.jpg	5	25	1.00	0.55	Typesof Process Interaction
+1h36m51s_screen.jpg	5	25	1.00	0.55	Typesof ProcessInteraction
+1h39m05s_screen.jpg	5	25	1.00	0.55	TypesofProcessInteraction
+1h39m19s_screen.jpg	5	25	1.00	0.55	TypesofProcessInteraction
+1h39m23s_screen.jpg	5	26	0.99	0.53	CompetitionforResources(1)
+1h40m23s_screen.jpg	5	27	1.00	0.54	Competition forResources(2)
+1h56m55s_screen.jpg	5	28	1.00	0.56	CriticalResources
+1h58m15s_screen.jpg	5	29	0.89	0.55	Mutual Exclusion Mechanismin Abstract
+2h02m26s_screen.jpg	5	30	1.00	0.57	CooperationbySharing(1)
+2h03m10s_screen.jpg	5	31	0.96	0.60	Cooperation bySharing(2)
+2h05m22s_screen.jpg	5	32	1.00	0.65	Cooperation byCommunication
+2h05m38s_screen.jpg	5	32	1.00	0.65	CooperationbyCommunication
+2h06m33s_screen.jpg	5	33	0.99	0.57	RequirementsforCritical Section Problem
+2h06m41s_screen.jpg	5	24	0.98	0.59	Operating System Concerns
+2h06m49s_screen.jpg	5	26	0.99	0.53	CompetitionforResources(1)
+2h07m01s_screen.jpg	5	30	1.00	0.57	Cooperation bySharing(1)
+2h07m09s_screen.jpg	5	33	0.99	0.57	Reguirements for Critical Section Problem
+2h10m55s_screen.jpg	5	34	1.00	0.65	Mutual ExclusioninOSKernel
+2h11m45s_screen.jpg	5	35	1.00	0.62	Mutual ExclusioninOSKernel
+2h11m51s_screen.jpg	5	36	1.00	0.64	Ways to Satisfy the Requirements for
+2h14m36s_screen.jpg	5	37	1.00	0.03	Mutual Exclusion:
+2h14m52s_screen.jpg	5	38	1.00	0.62	Assumption
+2h16m42s_screen.jpg	5	39	0.98	0.62	Dekker'sAlgorithm
+2h17m04s_screen.jpg	5	40	0.96	0.57	Dekker'sAlgorithm
+2h20m26s_screen.jpg	5	41	0.76	0.12	Process
+2h21m02s_screen.jpg	5	42	1.00	0.53	Dekker'sAlgorithm
+2h22m36s_screen.jpg	5	43	1.00	0.56	Dekker'sAlgorithm
+2h24m59s_screen.jpg	5	44	0.80	0.28	Enum boolean (false=o; true-l;);
+2h26m27s_screen.jpg	5	45	0.92	0.51	Second Attempt
+2h26m31s_screen.jpg	5	43	1.00	0.56	Dekker's Algorithm
+2h28m11s_screen.jpg	5	46	1.00	0.51	Dekker'sAlgorithm
+2h33m26s_screen.jpg	5	47	0.73	0.11	Process
+2h34m56s_screen.jpg	5	46	1.00	0.51	Dekker's Algorithm
+2h35m22s_screen.jpg	5	48	1.00	0.50	Dekker's Algorithm
+2h36m48s_screen.jpg	5	49	0.75	0.20	Process 0 */
+2h38m10s_screen.jpg	5	49	0.73	0.19	Process 0 */
+2h38m22s_screen.jpg	5	49	0.77	0.20	Process 0 */
+2h38m34s_screen.jpg	5	49	0.71	0.20	Process 0 */
+2h38m52s_screen.jpg	5	50	0.99	0.56	FourthAttempt
+2h39m15s_screen.jpg	5	51	1.00	0.51	Dekker's Algorithm
+2h40m37s_screen.jpg	5	52	0.62	0.05	boolean flag[2]=(false,false);
+2h40m49s_screen.jpg	5	52	0.67	0.03	boolean flag[2]=(false, false);
+2h42m11s_screen.jpg	5	52	0.62	0.03	boolean flag[2]=(false, false);
+2h42m33s_screen.jpg	5	52	0.64	0.02	boolean flag[2]=(false, false);
+2h42m55s_screen.jpg			0.00	0.00	
+2h42m59s_screen.jpg	X		0.12	0.00	智慧教学资源平台
+2h43m09s_screen.jpg	X		0.11	0.00	智慧教学资源平台
+2h45m23s_screen.jpg	X		0.00	0.00	本科课程评教提醒

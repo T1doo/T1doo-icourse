@@ -1,0 +1,153 @@
+shot	chapter	page	score	margin	ocr_first_line
+0h00m00s_screen.jpg			0.00	0.00	
+0h00m07s_screen.jpg			0.00	0.00	
+0h00m27s_screen.jpg			0.00	0.00	
+0h00m35s_screen.jpg			0.00	0.00	
+0h00m51s_screen.jpg			0.00	0.00	
+0h01m03s_screen.jpg			0.00	0.00	
+0h01m09s_screen.jpg	3	20	0.28	0.02	Operating Systems
+0h01m43s_screen.jpg	8	89	0.28	0.01	Operating Systems
+0h01m51s_screen.jpg	3	20	0.31	0.01	Operating Systems
+0h03m07s_screen.jpg	8	89	0.27	0.01	OPERATING
+0h04m11s_screen.jpg	X		0.25	0.01	Contact Information
+0h04m29s_screen.jpg	X		0.33	0.06	What to do?
+0h06m22s_screen.jpg	X		0.33	0.06	What to do?
+0h06m32s_screen.jpg	X		0.33	0.06	What to do?
+0h07m32s_screen.jpg			0.00	0.00	
+0h08m02s_screen.jpg	1	1	1.00	0.38	Computer SystemOverview
+0h08m18s_screen.jpg	1	2	0.95	0.44	Why should we understand the
+0h10m12s_screen.jpg	1	3	0.98	0.52	Main Contents
+0h10m56s_screen.jpg	1	5	0.58	0.26	ASimpleComputer
+0h12m30s_screen.jpg	1	5	0.58	0.26	ASimpleComputer
+0h12m50s_screen.jpg	1	5	0.55	0.21	ASimpleComputer
+0h13m01s_screen.jpg	1	6	0.92	0.34	Instructions
+0h14m05s_screen.jpg	1	8	0.70	0.35	Processors
+0h14m45s_screen.jpg	1	9	1.00	0.60	CPURegisters(1)
+0h15m17s_screen.jpg	1	9	1.00	0.60	CPURegisters(1)
+0h15m21s_screen.jpg	1	9	1.00	0.60	CPURegisters (1)
+0h16m49s_screen.jpg	1	10	1.00	0.63	Processor Registers (2)
+0h16m55s_screen.jpg	1	11	0.97	0.57	Processor Registers (3)
+0h16m59s_screen.jpg	1	12	1.00	0.59	Processor Registers (4)
+0h17m19s_screen.jpg	1	13	0.76	0.40	Instruction Execution(l)
+0h17m27s_screen.jpg	1	16	1.00	0.60	Execution Modes
+0h18m41s_screen.jpg	1	16	1.00	0.60	Execution Modes
+0h19m15s_screen.jpg	1	16	1.00	0.60	Execution Modes
+0h19m46s_screen.jpg	1	16	0.99	0.58	Execution Modes
+0h20m02s_screen.jpg	1	16	1.00	0.60	Execution Modes
+0h21m24s_screen.jpg	3	69	0.98	0.63	Modesof Execution(1)
+0h21m30s_screen.jpg	3	70	1.00	0.60	Modesof Execution(2)
+0h22m06s_screen.jpg	3	71	1.00	0.52	Modesof Execution(3)
+0h22m40s_screen.jpg	3	71	0.99	0.52	Modesof Execution(3)
+0h24m08s_screen.jpg	3	71	1.00	0.52	Modesof Execution(3)
+0h26m55s_screen.jpg	3	71	1.00	0.52	Modesof Execution (3)
+0h27m31s_screen.jpg	3	71	1.00	0.52	Modesof Execution(3)
+0h33m56s_screen.jpg	1	16	0.99	0.58	Execution Modes
+0h35m22s_screen.jpg	1	18	0.97	0.58	InterruptMechanism
+0h36m16s_screen.jpg	1	18	0.97	0.58	InterruptMechanism
+0h36m28s_screen.jpg	1	19	0.05	0.04	Classes ofInterrupts
+0h36m36s_screen.jpg	1	20	1.00	0.52	Interrupt Handler
+0h37m44s_screen.jpg	1	21	0.42	0.04	Instruction Cycle with Interrupts
+0h37m58s_screen.jpg	1	22	0.39	0.05	Instruction Cycle with Interrupts
+0h38m04s_screen.jpg	1	22	1.00	0.54	Instruction Cycle with Interrupts
+0h38m12s_screen.jpg	1	23	1.00	0.53	A Simple Procedure for Interrupt Handling
+0h39m03s_screen.jpg	1	24	0.88	0.07	User Program
+0h40m41s_screen.jpg	1	25	0.81	0.05	User Program
+0h44m29s_screen.jpg	1	25	0.77	0.05	User Program
+0h44m47s_screen.jpg	1	21	0.45	0.12	Instruction Cycle with Interrupts
+0h45m13s_screen.jpg	1	29	0.96	0.55	Multiple Interrupts (1)
+0h45m50s_screen.jpg	1	30	0.98	0.59	Multiple Interrupts (2)
+0h46m40s_screen.jpg	1	30	1.00	0.60	Multiple Interrupts (2)
+0h46m52s_screen.jpg	1	30	0.98	0.59	Multiple Interrupts (2)
+0h46m56s_screen.jpg	1	31	0.95	0.59	Disableinterruptssoprocessor
+0h47m16s_screen.jpg	1	32	1.00	0.58	Multiprogramming
+0h47m56s_screen.jpg	1	33	1.00	0.18	The Memory Hierarchy
+0h52m01s_screen.jpg			0.00	0.00	
+0h57m45s_screen.jpg	1	33	1.00	0.18	The Memory Hierarchy
+0h58m04s_screen.jpg	8	142	0.32	0.01	Memory
+0h58m16s_screen.jpg	1	34	1.00	0.69	Memory
+0h58m54s_screen.jpg	1	34	0.26	0.01	Memory Hierarchy
+1h04m16s_screen.jpg	1	36	1.00	0.72	Registers
+1h04m47s_screen.jpg	1	37	1.00	0.63	MainMemory
+1h04m57s_screen.jpg	1	37	1.00	0.63	MainMemory
+1h07m47s_screen.jpg	1	35	0.77	0.34	MemoryHierarchy
+1h10m13s_screen.jpg	1	39	0.52	0.17	Line
+1h15m00s_screen.jpg	1	43	1.00	0.59	The basis for the success
+1h16m08s_screen.jpg	1	43	1.00	0.59	The basis for the success
+1h16m12s_screen.jpg	1	43	1.00	0.59	The basis for the success
+1h16m26s_screen.jpg	1	43	1.00	0.59	The basis for the success
+1h16m36s_screen.jpg	1	43	1.00	0.59	The basis for the success
+1h18m29s_screen.jpg	8	59	0.21	0.00	Example:IntelCorei7Xeon5500
+1h19m03s_screen.jpg	1	45	0.97	0.67	Design of Cache Memory (1)
+1h19m09s_screen.jpg	1	46	1.00	0.54	I/ODevices
+1h20m21s_screen.jpg	1	47	1.00	0.60	I/ODevices
+1h21m29s_screen.jpg	1	48	1.00	0.64	Device Drivers
+1h22m35s_screen.jpg	1	49	1.00	0.55	DeviceRegisters
+1h25m12s_screen.jpg	1	50	0.90	0.47	I/O Communication Techniques
+1h25m44s_screen.jpg	1	51	0.67	0.31	Programmed I/O
+1h28m42s_screen.jpg	1	51	0.89	0.53	Programmed I/O
+1h29m04s_screen.jpg	1	51	0.85	0.49	Programmed 1/0
+1h29m12s_screen.jpg	1	51	0.88	0.50	Programmed I/O
+1h29m16s_screen.jpg	1	52	0.95	0.51	Withprogrammedl/O,theproblemisthattheprocessor
+1h29m30s_screen.jpg	1	53	0.73	0.42	Interrupt-Driven/O
+1h30m49s_screen.jpg	1	53	0.75	0.44	Interrupt-Driven I/O
+1h30m59s_screen.jpg	1	53	0.80	0.49	Interrupt-Driven I/O
+1h31m09s_screen.jpg	1	56	0.66	0.31	Direct Memory Access (1)
+1h31m25s_screen.jpg	1	56	0.68	0.31	Direct Memory Access (1)
+1h31m31s_screen.jpg	1	56	0.65	0.31	Direct Memory Access (1)
+1h33m57s_screen.jpg	1	57	1.00	0.60	Direct Memory Access (2)
+1h34m51s_screen.jpg	1	58	1.00	0.33	System Booting
+1h35m19s_screen.jpg	1	59	0.98	0.54	Booting the Computer
+1h36m35s_screen.jpg	1	60	0.99	0.49	Booting the Computer
+1h38m06s_screen.jpg	1	61	1.00	0.49	Booting the Computer
+1h38m10s_screen.jpg	1	60	0.99	0.49	Booting the Computer
+1h38m14s_screen.jpg	1	61	1.00	0.49	Booting the Computer
+1h39m06s_screen.jpg	1	61	0.99	0.50	Booting the Computer
+1h39m40s_screen.jpg	1	62	0.08	0.01	How Linux Boot?
+1h42m46s_screen.jpg			0.00	0.00	
+1h43m00s_screen.jpg	2	1	1.00	0.40	Operating System Overview
+1h57m23s_screen.jpg			0.00	0.00	
+1h57m41s_screen.jpg	2	1	1.00	0.40	Operating SystemOverview
+1h57m53s_screen.jpg	2	88	1.00	0.00	Contents
+1h58m55s_screen.jpg	2	4	0.97	0.42	Layers of Computer System
+2h00m39s_screen.jpg	2	5	1.00	0.57	WhatisanOs?
+2h01m51s_screen.jpg	2	6	1.00	0.61	Two Basic Functions
+2h02m46s_screen.jpg	2	6	1.00	0.61	Two Basic Functions
+2h03m30s_screen.jpg	2	6	1.00	0.61	Two Basic Functions
+2h04m00s_screen.jpg	2	7	1.00	0.70	OS as an Extended Machine
+2h08m58s_screen.jpg	2	8	0.79	0.03	TheAbstract Machine Interface
+2h12m07s_screen.jpg	2	9	0.99	0.57	Os as a Resource Manager (l)
+2h14m07s_screen.jpg	2	10	1.00	0.54	OS as a Resource Manager (2)
+2h16m56s_screen.jpg	2	11	1.00	0.60	OS as a Resource Manager (3)
+2h19m18s_screen.jpg	2	12	1.00	0.57	Kernel
+2h19m58s_screen.jpg	2	12	1.00	0.57	Kernel
+2h20m40s_screen.jpg	2	12	1.00	0.57	Kernel
+2h20m50s_screen.jpg	2	13	1.00	0.69	Ease of Evolution
+2h22m47s_screen.jpg	2	14	0.98	0.52	Operating-System Services
+2h22m51s_screen.jpg	2	88	0.94	0.00	Contents
+2h24m09s_screen.jpg	2	16	1.00	0.50	Serial Processing(from late1940s to themid-
+2h26m49s_screen.jpg	2	17	1.00	0.74	Serial Processing
+2h28m28s_screen.jpg	2	18	0.99	0.69	Serial Processing
+2h30m46s_screen.jpg	2	18	0.98	0.68	Serial Processing
+2h30m50s_screen.jpg	2	18	0.99	0.68	Serial Processing
+2h30m58s_screen.jpg	2	19	1.00	0.63	Serial Processing
+2h31m52s_screen.jpg	2	20	0.92	0.61	SimpleBatchSystems
+2h34m42s_screen.jpg	2	20	0.92	0.61	SimpleBatchSystems
+2h34m56s_screen.jpg	2	20	0.91	0.60	SimpleBatchSystems
+2h34m59s_screen.jpg	2	21	0.99	0.66	SimpleBatchSystems
+2h36m07s_screen.jpg	2	22	0.99	0.66	Simple Batch System
+2h36m17s_screen.jpg	2	22	0.98	0.66	Simple BatchSystem
+2h36m23s_screen.jpg	2	22	0.97	0.65	Simple Batch System
+2h37m43s_screen.jpg	2	22	0.97	0.65	Simple Batch System
+2h39m17s_screen.jpg	2	22	0.99	0.66	Simple Batch System
+2h40m03s_screen.jpg	X		0.34	0.00	EarlyOses weredeveloped
+2h40m45s_screen.jpg	2	24	1.00	0.61	IBM701-AnalyticalControl Unit(CPU)
+2h41m05s_screen.jpg	2	25	1.00	0.64	IBM 706-Electrostatic Storage Unit
+2h41m19s_screen.jpg	2	26	0.72	0.38	IBM711-PunchedCardReader
+2h41m24s_screen.jpg	2	27	1.00	0.59	IBM726-MagneticTapeReader/Recorder
+2h41m38s_screen.jpg	2	28	1.00	0.65	Job Control Language (JCL)
+2h42m16s_screen.jpg	2	30	0.77	0.36	Multiprogrammed BatchSystems
+2h43m00s_screen.jpg			0.00	0.00	
+2h43m06s_screen.jpg	X		0.17	0.00	智慧教学资源平台
+2h43m10s_screen.jpg	X		0.00	0.00	本科课程评教提醒
+2h43m44s_screen.jpg	X		0.03	0.00	上午、下午第1、2节课后、请不关设备
+2h47m34s_screen.jpg	X		0.00	0.00	本科课程评教提留

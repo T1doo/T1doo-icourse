@@ -1,0 +1,149 @@
+shot	chapter	page	score	margin	ocr_first_line
+0h00m00s_screen.jpg	7	1	1.00	0.23	Memory Management
+0h03m21s_screen.jpg	7	82	1.00	0.00	MainContents
+0h05m23s_screen.jpg	7	4	1.00	0.53	Logical Addressversus Physical Address
+0h08m50s_screen.jpg	7	5	0.81	0.45	Operating Systems:EarlyDays
+0h11m16s_screen.jpg	7	5	0.83	0.46	Operating Systems:EarlyDays
+0h11m44s_screen.jpg	7	6	1.00	0.63	UniprogrammedOs
+0h12m26s_screen.jpg	7	7	0.94	0.06	Physical Addressing
+0h12m30s_screen.jpg	7	8	0.68	0.32	Operating Systems:Multiprogramming and
+0h14m40s_screen.jpg	7	8	0.68	0.32	Operating Systems:Multiprogramming and
+0h15m06s_screen.jpg	7	8	0.67	0.31	Operating Systems:Multiprogramming and
+0h15m52s_screen.jpg	7	8	0.66	0.30	Operating Systems:Multiprogramming and
+0h16m12s_screen.jpg	7	8	0.67	0.31	Operating Systems:Multiprogramming and
+0h16m20s_screen.jpg	7	9	0.89	0.53	Programming Course:
+0h18m17s_screen.jpg	7	8	0.67	0.32	Operating Systems:Multiprogramming and
+0h18m31s_screen.jpg	7	10	1.00	0.60	No MemoryAbstraction
+0h20m03s_screen.jpg	7	10	1.00	0.60	No MemoryAbstraction
+0h20m49s_screen.jpg	7	11	1.00	0.58	MemoryAbstraction:Address Space
+0h21m23s_screen.jpg	7	11	1.00	0.58	MemoryAbstraction:AddressSpace
+0h21m35s_screen.jpg	7	11	1.00	0.58	MemoryAbstraction:AddressSpace
+0h22m01s_screen.jpg	7	12	0.23	0.02	A Simple Example:Address Space
+0h24m48s_screen.jpg	7	12	0.23	0.03	A Simple Example:Address Space
+0h25m02s_screen.jpg	7	12	0.22	0.00	A Simple Example:Address Space
+0h25m26s_screen.jpg	7	12	0.22	0.01	A Simple Example:Address Space
+0h25m34s_screen.jpg	7	13	0.90	0.53	MultiprogrammedOs
+0h27m06s_screen.jpg	7	14	0.61	0.08	Virtual Addressing
+0h27m30s_screen.jpg	7	15	0.98	0.54	VirtualizingMemory
+0h27m40s_screen.jpg	7	16	1.00	0.64	MemoryVirtualization:Goals
+0h30m14s_screen.jpg	7	17	0.98	0.54	MemoryVirtualization:Problems
+0h31m20s_screen.jpg	7	35	1.00	0.07	Main Contents
+0h31m26s_screen.jpg	7	19	0.99	0.66	Example:Multistep Processing of
+0h33m05s_screen.jpg	7	19	0.98	0.66	Example:Multistep Processing of
+0h33m43s_screen.jpg	7	19	0.99	0.66	Example: Multistep Processing of
+0h33m55s_screen.jpg	7	20	0.75	0.37	other
+0h34m59s_screen.jpg	7	21	1.00	0.64	Address Binding
+0h35m33s_screen.jpg	7	21	0.99	0.63	Address Binding
+0h35m41s_screen.jpg	7	21	0.99	0.63	AddressBinding
+0h37m03s_screen.jpg	7	30	0.98	0.55	Swapping（交换）
+0h39m07s_screen.jpg	7	31	1.00	0.69	Swapping vs Virtual Memory
+0h39m55s_screen.jpg	7	32	0.93	0.39	operating
+0h40m07s_screen.jpg	7	33	1.00	0.59	Overlay
+0h41m52s_screen.jpg	7	34	0.88	0.59	Overlay
+0h44m14s_screen.jpg	7	82	0.95	0.00	MainContents
+0h44m32s_screen.jpg	7	36	1.00	0.47	Introduction
+0h45m00s_screen.jpg	7	37	0.95	0.45	Memory Partitioning
+0h45m42s_screen.jpg	7	38	1.00	0.52	Fixed Partitioning (1)
+0h46m30s_screen.jpg	7	38	0.96	0.49	Fixed Partitioning (l)
+0h46m36s_screen.jpg	7	38	0.98	0.50	Fixed Partitioning (l)
+0h53m03s_screen.jpg	7	38	0.98	0.51	Fixed Partitioning (1l)
+0h53m09s_screen.jpg	7	38	0.98	0.51	Fixed Partitioning (1l)
+0h57m34s_screen.jpg	7	39	0.87	0.35	Operating System
+0h58m26s_screen.jpg	7	39	0.67	0.25	Operating Sysem
+0h58m50s_screen.jpg	7	39	0.83	0.30	Opernting System
+0h58m54s_screen.jpg	7	40	1.00	0.67	Fixed Partitioning (2)
+1h01m18s_screen.jpg	7	41	1.00	0.57	Fixed Partitioning (3)
+1h02m48s_screen.jpg	7	42	0.99	0.66	Fixed Partitioning (4)
+1h05m30s_screen.jpg	7	42	1.00	0.67	Fixed Partitioning (4)
+1h06m09s_screen.jpg	7	42	1.00	0.67	Fixed Partitioning (4)
+1h06m19s_screen.jpg	7	42	1.00	0.67	Fixed Partitioning (4)
+1h06m53s_screen.jpg	7	42	0.97	0.65	Fixed Partitioning (4)
+1h06m57s_screen.jpg	7	43	0.56	0.15	05
+1h08m29s_screen.jpg	7	44	1.00	0.49	Fixed Partitioning (5)
+1h09m09s_screen.jpg	7	45	1.00	0.62	Fixed Partitioning (6)
+1h10m51s_screen.jpg	7	46	0.99	0.65	Dynamic Partitioning (l)
+1h12m15s_screen.jpg	7	46	0.98	0.64	Dynamic Partitioning (l)
+1h12m29s_screen.jpg	7	47	0.63	0.33	64M main memory, where
+1h13m33s_screen.jpg	8	8	0.27	0.21	Operating
+1h14m46s_screen.jpg	8	8	0.26	0.21	Operating
+1h15m34s_screen.jpg	8	8	0.28	0.21	Operating
+1h15m38s_screen.jpg	7	49	0.99	0.63	Dynamic Partitioning(2)Compaction(紧
+1h15m42s_screen.jpg	7	49	0.99	0.63	Dynamic Partitioning(2)Compaction(紧
+1h15m46s_screen.jpg	7	49	0.99	0.63	Dynamic Partitioning(2)Compaction (紧
+1h16m34s_screen.jpg	7	49	0.98	0.63	Dynamic Partitioning(2)Compaction(紧
+1h16m40s_screen.jpg	7	49	0.99	0.63	Dynamic Partitioning(2)Compaction(紧
+1h17m18s_screen.jpg	7	50	0.79	0.39	Dynamic Partitioning (3)
+1h19m20s_screen.jpg	7	51	1.00	0.63	Dynamic Partitioning (4)
+1h19m32s_screen.jpg	7	50	0.78	0.36	Dynamic Partitioning (3)
+1h20m02s_screen.jpg	7	51	0.99	0.62	Dynamic Partitioning (4)
+1h21m04s_screen.jpg	7	51	0.99	0.62	Dynamic Partitioning (4)
+1h21m34s_screen.jpg	7	51	1.00	0.63	Dynamic Partitioning (4)
+1h22m17s_screen.jpg	7	52	1.00	0.63	Dynamic Partitioning (5)
+1h23m55s_screen.jpg	7	53	1.00	0.43	Dynamic Partitioning (6)
+1h24m21s_screen.jpg	7	54	0.49	0.22	8M
+1h26m29s_screen.jpg	7	55	1.00	0.59	Dynamic Partitioning (7)
+1h27m03s_screen.jpg	7	56	0.99	0.60	Dynamic Partitioning (8)
+1h29m21s_screen.jpg	7	57	1.00	0.70	BuddySystem (1)
+1h32m14s_screen.jpg	7	58	0.94	0.68	Buddy System (2)
+1h32m56s_screen.jpg			0.00	0.00	1-Megabyte block
+1h34m28s_screen.jpg	X		0.80	0.47	I-Megabyte block
+1h34m50s_screen.jpg	7	59	0.86	0.52	1-Megabyte block
+1h35m14s_screen.jpg	7	59	0.81	0.50	1-Megabyte block
+1h35m46s_screen.jpg	7	59	0.72	0.40	1-Megabyte block
+1h36m02s_screen.jpg	7	59	0.71	0.39	1-Megabyte block
+1h36m20s_screen.jpg	7	59	0.72	0.40	1-Megabyte block
+1h36m24s_screen.jpg	7	59	0.73	0.40	1-Megabyte block
+1h36m44s_screen.jpg	X		0.74	0.40	I-Megabyte block
+1h36m56s_screen.jpg	7	59	0.73	0.40	1-Megabyte block
+1h37m52s_screen.jpg	7	60	0.73	0.46	IM
+1h37m58s_screen.jpg	7	61	0.99	0.66	Relocation(1)
+1h39m41s_screen.jpg	7	63	1.00	0.56	Registers Used during Execution
+1h40m55s_screen.jpg	7	63	1.00	0.56	Registers Used during Execution
+1h41m31s_screen.jpg	7	64	0.84	0.35	Hardware Support for Relocation
+1h57m17s_screen.jpg	7	65	1.00	0.55	Registers Used during Execution
+1h57m59s_screen.jpg	7	82	0.95	0.00	MainContents
+1h58m33s_screen.jpg	7	67	0.99	0.63	Paging
+2h00m55s_screen.jpg	7	68	1.00	0.57	An Example
+2h01m21s_screen.jpg	7	69	0.94	0.44	Frame
+2h01m35s_screen.jpg	7	69	0.89	0.43	Frame
+2h01m43s_screen.jpg	7	69	0.75	0.38	Frame
+2h01m55s_screen.jpg	7	70	0.81	0.12	A2
+2h02m01s_screen.jpg	7	70	0.89	0.53	Processes A, B,and C are all blocked
+2h02m57s_screen.jpg	7	70	0.80	0.45	Processes A, B,and Care all blocked
+2h03m30s_screen.jpg	7	71	1.00	0.57	Page Tableand Logical Address
+2h03m58s_screen.jpg	7	71	1.00	0.57	Page Table and Logical Address
+2h04m06s_screen.jpg	7	71	1.00	0.57	Page Table and Logical Address
+2h05m22s_screen.jpg	7	72	0.53	0.17	Page tables and free frame list
+2h07m38s_screen.jpg	7	73	1.00	0.43	Pagingv.s Partitioning
+2h07m42s_screen.jpg	7	72	0.55	0.23	Page tables and free frame list
+2h07m48s_screen.jpg	7	73	1.00	0.43	Paging v.s Partitioning
+2h09m22s_screen.jpg	7	74	1.00	0.61	Page Size
+2h10m30s_screen.jpg	7	74	1.00	0.61	PageSize
+2h10m56s_screen.jpg	7	74	0.33	0.01	Relative address = 1502
+2h14m59s_screen.jpg	7	76	0.93	0.16	AddressTranslation
+2h15m45s_screen.jpg	7	76	0.92	0.15	AddressTranslation
+2h16m41s_screen.jpg	7	76	0.92	0.15	Address Translation
+2h16m57s_screen.jpg	7	77	0.80	0.15	Logical
+2h18m39s_screen.jpg	X		0.53	0.06	16-bit logical address
+2h19m07s_screen.jpg	7	79	1.00	0.62	Protection
+2h21m32s_screen.jpg	7	79	1.00	0.62	Protection
+2h21m36s_screen.jpg	7	79	1.00	0.62	Protection
+2h21m54s_screen.jpg	7	80	0.93	0.64	Valid (v)orinvalid (i)bitinapagetable
+2h25m48s_screen.jpg	7	81	0.71	0.28	Shared Pages
+2h27m53s_screen.jpg	7	80	0.95	0.66	Valid (v)orinvalid (i)bitinapagetable
+2h27m57s_screen.jpg	7	79	1.00	0.62	Protection
+2h28m07s_screen.jpg	7	82	0.91	0.00	MainContents
+2h28m15s_screen.jpg	7	83	1.00	0.59	User's View of a Program
+2h30m11s_screen.jpg	7	84	0.81	0.20	User's View ofaProgram
+2h30m35s_screen.jpg	7	85	1.00	0.58	Segmentation
+2h31m55s_screen.jpg	7	86	1.00	0.56	Segmentation v.s Dynamic Partitioning
+2h33m43s_screen.jpg	7	87	1.00	0.56	Segmentation v.s Paging
+2h34m49s_screen.jpg	7	88	1.00	0.62	Segment Table Entry
+2h35m11s_screen.jpg	7	88	1.00	0.62	Segment Table Entry
+2h35m23s_screen.jpg	7	88	1.00	0.62	Segment Table Entry
+2h36m36s_screen.jpg	7	91	0.61	0.04	Logical address =
+2h38m26s_screen.jpg	7	90	0.80	0.43	Asetof 5base
+2h40m00s_screen.jpg	7	90	0.79	0.43	Asetof5base
+2h40m58s_screen.jpg	7	91	1.00	0.38	Address Translation
+2h43m04s_screen.jpg	X		0.02	0.00	本科课程评敏提醒
+2h44m25s_screen.jpg	X		0.12	0.00	智慧教学资源平台

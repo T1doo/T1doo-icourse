@@ -1,0 +1,136 @@
+shot	chapter	page	score	margin	ocr_first_line
+0h00m00s_screen.jpg	3	63	0.91	0.00	Outline
+0h00m23s_screen.jpg	3	49	1.00	0.61	Process Location
+0h00m27s_screen.jpg	3	50	1.00	0.67	Process Image
+0h00m31s_screen.jpg	3	48	0.76	0.33	Process:Information
+0h00m37s_screen.jpg	3	63	0.91	0.00	Outline
+0h03m41s_screen.jpg	3	47	1.00	0.45	ProcessTables
+0h04m29s_screen.jpg	3	48	0.78	0.36	Process:Information
+0h06m57s_screen.jpg	3	48	0.77	0.35	Process:Information
+0h07m01s_screen.jpg	3	49	1.00	0.61	ProcessLocation
+0h09m05s_screen.jpg	3	50	1.00	0.67	Process Image
+0h09m08s_screen.jpg	3	51	0.87	0.48	MemoryLayoutof Process
+0h09m18s_screen.jpg	3	52	0.97	0.67	ProcessControl Block(PCB)
+0h10m08s_screen.jpg	3	53	0.93	0.55	Process ControlBlock
+0h13m58s_screen.jpg	3	54	0.86	0.72	Process Control Block:Information
+0h14m12s_screen.jpg	3	55	0.99	0.62	PCB Information:Process Control
+0h15m48s_screen.jpg	3	56	1.00	0.62	PCB Information:Process Control
+0h16m36s_screen.jpg	3	57	1.00	0.56	PCBInformation:Process Control
+0h17m02s_screen.jpg	3	60	1.00	0.86	The Organization of PCBs
+0h17m08s_screen.jpg	3	61	0.45	0.41	PCBI
+0h17m26s_screen.jpg	3	63	0.89	0.00	Outline
+0h17m56s_screen.jpg	3	64	1.00	0.64	Process Creation
+0h20m45s_screen.jpg	3	65	0.77	0.47	Transformation fromProgramto Process
+0h22m43s_screen.jpg	3	65	0.78	0.46	Transformation from Program to Process
+0h22m53s_screen.jpg	3	65	0.77	0.45	Transformation from Program to Process
+0h23m11s_screen.jpg	3	66	0.81	0.56	ASimple Example in Unix
+0h27m13s_screen.jpg	3	67	0.94	0.74	The SeparationofforkO and execo
+0h28m20s_screen.jpg	3	67	0.95	0.74	The Separation of forkO and execo
+0h30m32s_screen.jpg	3	67	0.94	0.74	TheSeparationof forko and execo)
+0h32m56s_screen.jpg	3	68	1.00	0.65	Process Termination
+0h33m28s_screen.jpg	3	68	1.00	0.65	ProcessTermination
+0h33m34s_screen.jpg	3	68	1.00	0.65	ProcessTermination
+0h33m48s_screen.jpg	3	69	0.98	0.63	Modesof Execution (1)
+0h34m30s_screen.jpg	3	69	0.98	0.63	Modes of Execution (1)
+0h35m00s_screen.jpg	3	69	0.98	0.63	Modesof Execution (1)
+0h35m16s_screen.jpg	3	70	1.00	0.60	Modesof Execution(2)
+0h35m40s_screen.jpg	3	71	1.00	0.52	Modesof Execution(3)
+0h37m19s_screen.jpg	3	72	1.00	0.60	Modesof Execution(3)
+0h38m31s_screen.jpg	3	72	1.00	0.60	Modesof Execution(3)
+0h38m53s_screen.jpg	3	73	0.80	0.27	Mode
+0h38m57s_screen.jpg	3	77	0.30	0.12	ModeSwitching（模式切换）
+0h39m21s_screen.jpg	3	77	0.30	0.12	ModeSwitching（模式切换）
+0h39m59s_screen.jpg	3	77	0.30	0.12	ModeSwitching（模式切换）
+0h42m25s_screen.jpg	3	75	0.99	0.90	Mode Switching:Workflow
+0h43m31s_screen.jpg	3	76	0.99	0.59	ModeSwitching
+0h44m03s_screen.jpg	3	77	0.99	0.72	Mode Switching:When?
+0h45m49s_screen.jpg	3	73	0.95	0.43	Mode
+0h46m58s_screen.jpg	3	77	0.99	0.72	Mode Switching:When?
+0h50m46s_screen.jpg	3	77	0.99	0.73	Mode Switching:When?
+0h51m26s_screen.jpg	3	77	0.99	0.72	Mode Switching:When?
+0h53m20s_screen.jpg	3	77	0.98	0.71	Mode Switching:When?
+1h00m07s_screen.jpg	3	77	0.38	0.02	Traps
+1h01m31s_screen.jpg	1	12	0.84	0.12	Interrupt
+1h01m39s_screen.jpg	3	81	1.00	0.48	Context Switching:Definition
+1h03m11s_screen.jpg	3	82	0.90	0.35	Context Switching
+1h04m25s_screen.jpg	3	83	1.00	0.57	Process Switching
+1h05m54s_screen.jpg	3	83	1.00	0.57	Process Switching
+1h08m28s_screen.jpg	3	84	0.95	0.55	Steps of a Process Switching
+1h13m20s_screen.jpg			0.00	0.00	
+1h14m09s_screen.jpg	3	84	0.95	0.55	Steps of a Process Switching
+1h15m13s_screen.jpg	3	65	0.82	0.48	Transformation from Program to Process
+1h15m17s_screen.jpg	3	67	0.96	0.75	The Separationof forkO and execo
+1h15m21s_screen.jpg	3	69	0.98	0.63	Modesof Execution (1)
+1h15m55s_screen.jpg	3	75	0.99	0.90	Mode Switching:Workflow
+1h15m59s_screen.jpg	3	77	0.99	0.73	Mode Switching:When?
+1h16m21s_screen.jpg	3	77	0.99	0.74	Mode Switching:When?
+1h16m31s_screen.jpg	3	77	0.99	0.73	Mode Switching:When?
+1h16m39s_screen.jpg	3	81	1.00	0.48	Context Switching:Definition
+1h16m47s_screen.jpg	3	83	1.00	0.57	Process Switching
+1h16m51s_screen.jpg	3	84	0.95	0.55	Steps of a Process Switching
+1h17m09s_screen.jpg			0.00	0.00	
+1h17m25s_screen.jpg			0.00	0.00	Threads
+1h18m17s_screen.jpg	4	53	1.00	0.00	Organization
+1h18m53s_screen.jpg	4	53	1.00	0.00	Organization
+1h19m01s_screen.jpg	4	4	0.77	0.36	Two Characteristics of Processes
+1h19m27s_screen.jpg	4	4	0.77	0.36	Two Characteristics of Processes
+1h20m47s_screen.jpg	4	5	0.67	0.27	Threadsand Processes
+1h22m31s_screen.jpg	4	6	0.92	0.44	Address Space with Multiple Threads
+1h24m00s_screen.jpg	4	7	1.00	0.54	Thread
+1h25m30s_screen.jpg	4	8	0.91	0.47	Process Items vs.Thread Items
+1h26m44s_screen.jpg	4	9	1.00	0.63	EachThread HasItsOwnStack
+1h27m46s_screen.jpg	4	10	0.72	0.32	ContextSwitching
+1h28m44s_screen.jpg	4	10	0.72	0.32	ContextSwitching
+1h32m09s_screen.jpg	4	12	0.59	0.30	OverheadComparison
+1h32m21s_screen.jpg	4	12	0.59	0.29	Overhead Comparison
+1h32m39s_screen.jpg	4	13	1.00	0.61	Example (1)
+1h37m13s_screen.jpg	5	21	0.33	0.03	Example(3)
+1h39m03s_screen.jpg	4	16	0.49	0.08	InterleavingExecution
+1h39m11s_screen.jpg	4	17	1.00	0.65	Why Do We Need Threads?
+1h58m15s_screen.jpg	4	18	1.00	0.50	Benefitsof Threads
+1h58m51s_screen.jpg	4	18	0.99	0.50	Benefitsof Threads
+2h00m32s_screen.jpg	4	19	1.00	0.52	Multithreading(1)
+2h00m52s_screen.jpg	4	19	1.00	0.52	Multithreading(1)
+2h01m06s_screen.jpg	4	19	1.00	0.52	Multithreading(1)
+2h01m52s_screen.jpg	4	20	1.00	0.54	Multithreading(2)
+2h02m18s_screen.jpg	4	17	0.36	0.02	333
+2h04m06s_screen.jpg	X		0.47	0.00	Process3
+2h05m28s_screen.jpg	4	23	0.05	0.01	单线程进程模型
+2h06m18s_screen.jpg	4	24	1.00	0.59	Scheduling and Dispatching
+2h07m38s_screen.jpg	4	25	0.96	0.57	Thread Functionality (l)
+2h07m48s_screen.jpg	4	26	1.00	0.61	Thread Functionality (2)
+2h07m54s_screen.jpg	4	53	1.00	0.00	Organization
+2h08m12s_screen.jpg	4	28	1.00	0.59	User-Level and Kernel-Level Threads
+2h08m38s_screen.jpg	4	29	1.00	0.59	User-Level Threads
+2h11m39s_screen.jpg	4	30	0.95	0.59	Process
+2h12m25s_screen.jpg	4	30	0.93	0.58	Process
+2h12m45s_screen.jpg	4	30	0.94	0.59	Process
+2h12m49s_screen.jpg	4	31	1.00	0.47	The Relationships between User-Level Thread
+2h13m29s_screen.jpg	4	32	0.81	0.08	Thread 1
+2h14m55s_screen.jpg	4	33	1.00	0.53	Problems
+2h15m47s_screen.jpg	4	33	1.00	0.53	Problems
+2h16m25s_screen.jpg	4	33	1.00	0.53	Problems
+2h16m45s_screen.jpg	4	34	0.79	0.24	The thread 2 is
+2h19m22s_screen.jpg	4	35	0.84	0.00	The thread 2is
+2h19m54s_screen.jpg	4	35	0.90	0.21	Thethread 2is
+2h20m40s_screen.jpg	4	36	0.85	0.28	Thrend 1
+2h21m10s_screen.jpg	4	36	0.83	0.31	Thread 1
+2h21m34s_screen.jpg	4	36	0.86	0.32	Thread 1
+2h21m40s_screen.jpg	4	36	0.88	0.39	Thread 1goes from
+2h22m20s_screen.jpg	4	36	0.22	0.02	(b)
+2h22m34s_screen.jpg	4	38	1.00	0.57	AdvantagesofULTs
+2h23m44s_screen.jpg	4	39	1.00	0.57	Disadvantages of ULTs
+2h26m40s_screen.jpg	4	39	0.99	0.56	DisadvantagesofULTs
+2h27m06s_screen.jpg	4	40	1.00	0.70	BlockingSystemCalls
+2h27m51s_screen.jpg	4	41	0.96	0.60	Jacketing Technique
+2h29m17s_screen.jpg	4	42	1.00	0.52	Kernel-Level Threads
+2h31m01s_screen.jpg	4	44	1.00	0.55	AdvantagesofKLTs
+2h32m43s_screen.jpg	4	45	1.00	0.65	DisadvantagesofKLTs
+2h34m13s_screen.jpg	4	46	1.00	0.43	Relationships between UserThreads and
+2h34m35s_screen.jpg	4	46	0.98	0.41	Relationships between UserThreads and
+2h34m47s_screen.jpg	4	46	1.00	0.43	Relationships between UserThreads and
+2h36m42s_screen.jpg	4	46	1.00	0.43	Relationships between User Threads and
+2h37m18s_screen.jpg	4	49	0.24	0.00	User
+2h37m44s_screen.jpg	4	53	0.92	0.00	Organization
+2h38m46s_screen.jpg			0.00	0.00	
+2h38m56s_screen.jpg	X		0.12	0.00	智慧教学资源平台
