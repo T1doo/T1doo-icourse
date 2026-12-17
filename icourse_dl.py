@@ -190,7 +190,12 @@ def ensure_release(tag: str, title: str) -> set[str]:
         gh("release", "create", tag, "--title", title,
            "--notes", f"iCourse replays: {title}")
         return set()
-    return {a["name"] for a in json.loads(r.stdout)["assets"]}
+    # A whole-lecture .mp4 under MIN_LECTURE_BYTES is a truncated upload of a
+    # replay that was still processing: treat it as missing so it is redone
+    # (upload uses --clobber).
+    return {a["name"] for a in json.loads(r.stdout)["assets"]
+            if not (a["name"].endswith(".mp4")
+                    and a.get("size", MIN_LECTURE_BYTES) < MIN_LECTURE_BYTES)}
 
 
 MIN_LECTURE_BYTES = 200 << 20
