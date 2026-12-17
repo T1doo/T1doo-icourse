@@ -13,6 +13,7 @@ def gen(path, tag, unit, today):
     for a in sorted(assets(tag),key=lambda a:a["name"]):
         m=re.match(r"(\d{4}-\d\d-\d\d)_s(\d+)-(\d+)\.mp4(\.part\d+)?$",a["name"])
         if not m: continue
+        if a["name"].endswith(".mp4") and a["size"] < (200<<20): continue
         k=a["name"].split(".mp4")[0]
         lec.setdefault(k,{"m":m,"size":0,"parts":[]})
         lec[k]["size"]+=a["size"]; lec[k]["parts"].append(a["name"])

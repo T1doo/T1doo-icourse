@@ -2,7 +2,7 @@
 
 - iCourse course_id：40423
 - GitHub Release：[culture-40423](https://github.com/T1doo/T1doo-icourse/releases/tag/culture-40423)
-- 已下载 12 节，共 19.8 GB（截至 2026-12-13）
+- 已下载 12 节，共 19.8 GB（截至 2026-12-17）
 
 超过 2 GB 的视频被拆成 `.part00`、`.part01`，把同一节的所有分片下载到同一文件夹后合并：
 
