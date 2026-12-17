@@ -193,6 +193,9 @@ def ensure_release(tag: str, title: str) -> set[str]:
     return {a["name"] for a in json.loads(r.stdout)["assets"]}
 
 
+MIN_LECTURE_BYTES = 200 << 20
+
+
 def download(client: ICourseClient, url: str, path: str):
     t0 = time.time()
     resp = client.vpn.get(url, stream=True, timeout=(30, 300))
@@ -209,6 +212,13 @@ def download(client: ICourseClient, url: str, path: str):
                 print(f"    {done >> 20} MB {pct}", flush=True)
     if total and done < total:
         raise RuntimeError(f"incomplete download {done}/{total}")
+    # A replay that is still being processed can come back as a short,
+    # truncated stream without content-length (seen 2026-12-17: 23 MB for a
+    # 2h45m lecture). Real lectures are always well over 200 MB.
+    if done < MIN_LECTURE_BYTES:
+        os.remove(path + ".part")
+        raise RuntimeError(f"only {done >> 20} MB received; replay probably "
+                           "not ready yet")
     os.replace(path + ".part", path)
     print(f"    done: {done >> 20} MB in {time.time() - t0:.0f}s")
 
