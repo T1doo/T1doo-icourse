@@ -2,7 +2,7 @@
 
 - iCourse course_id：38087
 - GitHub Release：[linalg-38087](https://github.com/T1doo/T1doo-icourse/releases/tag/linalg-38087)
-- 已下载 29 节，共 48.1 GB（截至 2026-12-18）
+- 已下载 29 节，共 48.1 GB（截至 2026-12-19）
 
 超过 2 GB 的视频被拆成 `.part00`、`.part01`，把同一节的所有分片下载到同一文件夹后合并：
 

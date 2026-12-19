@@ -5,7 +5,7 @@
 | 计算理论基础 | 李元 | 15 | 37 GB | [toc-38847.md](toc-38847.md) |
 | 线性代数A | 张巍 | 29 | 48 GB | [linalg-38200.md](linalg-38200.md) |
 | 线性代数A | 阚海斌 | 29 | 48 GB | [linalg-38087.md](linalg-38087.md) |
-| 概率论与数理统计 | 王勇 | 27 | 57 GB | [prob-stat-39125.md](prob-stat-39125.md) |
-| 计算机网络 | 陈阳 | 12 | 26 GB | [network-40677.md](network-40677.md) |
+| 概率论与数理统计 | 王勇 | 28 | 58 GB | [prob-stat-39125.md](prob-stat-39125.md) |
+| 计算机网络 | 陈阳 | 13 | 29 GB | [network-40677.md](network-40677.md) |
 | 操作系统 | 谢志鹏 | 14 | 36 GB | [os-40297.md](os-40297.md) |
-| 中美文化对比研究 | 孙文捷 | 12 | 20 GB | [culture-40423.md](culture-40423.md) |
+| 中美文化对比研究 | 孙文捷 | 13 | 21 GB | [culture-40423.md](culture-40423.md) |
