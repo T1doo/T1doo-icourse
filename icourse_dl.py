@@ -19,9 +19,11 @@ import subprocess
 import sys
 import time
 
+import requests
+
 from src.api.icourse import ICourseClient
 from src.api.webvpn import WebVPNSession
-from src.mp4check import assets_truncated, file_truncated
+from src.mp4check import assets_truncated, expected_size, file_truncated
 
 # Chinese course title -> ASCII release tag
 COURSE_SLUGS = {
@@ -240,30 +242,57 @@ MIN_LECTURE_BYTES = 200 << 20
 
 
 def download(client: ICourseClient, url: str, path: str):
+    """Download url to path, resuming with Range requests when the stream
+    stops early.
+
+    iCourse/WebVPN serves replays without Content-Length and sometimes just
+    closes the connection mid-file (2026-12-22: three tries of one lecture
+    ended at 28, 35 and 392 MB, while the file's own header said ~1.7 GB).
+    The MP4 box headers tell how big the file should be, so we keep asking
+    for the rest.
+    """
     t0 = time.time()
-    resp = client.vpn.get(url, stream=True, timeout=(30, 300))
-    resp.raise_for_status()
-    total = int(resp.headers.get("content-length", 0))
-    done, last = 0, 0.0
-    with open(path + ".part", "wb") as f:
-        for chunk in resp.iter_content(chunk_size=1 << 20):
-            f.write(chunk)
-            done += len(chunk)
-            if time.time() - last > 30:
-                last = time.time()
-                pct = f"{done * 100 // total}%" if total else ""
-                print(f"    {done >> 20} MB {pct}", flush=True)
-    if total and done < total:
-        raise RuntimeError(f"incomplete download {done}/{total}")
-    # A replay that is still being processed can come back as a short,
-    # truncated stream without content-length (seen 2026-12-17: 23 MB for a
-    # 2h45m lecture). Real lectures are always well over 200 MB.
-    if done < MIN_LECTURE_BYTES or file_truncated(path + ".part"):
-        os.remove(path + ".part")
-        raise RuntimeError(f"truncated ({done >> 20} MB received); replay "
-                           "probably not ready yet")
-    os.replace(path + ".part", path)
-    print(f"    done: {done >> 20} MB in {time.time() - t0:.0f}s")
+    part = path + ".part"
+    done, last, resumes = 0, 0.0, 0
+    open(part, "wb").close()
+    while True:
+        headers = {"Range": f"bytes={done}-"} if done else {}
+        resp = client.vpn.get(url, stream=True, timeout=(30, 300),
+                              headers=headers)
+        resp.raise_for_status()
+        if done and resp.status_code != 206:
+            print("    server ignored Range; starting over", flush=True)
+            done = 0
+            open(part, "wb").close()
+        total = int(resp.headers.get("content-length", 0))
+        try:
+            with open(part, "ab") as f:
+                for chunk in resp.iter_content(chunk_size=1 << 20):
+                    f.write(chunk)
+                    done += len(chunk)
+                    if time.time() - last > 30:
+                        last = time.time()
+                        print(f"    {done >> 20} MB", flush=True)
+        except requests.exceptions.RequestException as e:
+            print(f"    stream error at {done >> 20} MB: {type(e).__name__}",
+                  flush=True)
+        want = expected_size(part)
+        if want is None and not file_truncated(part) \
+                and done >= MIN_LECTURE_BYTES:
+            break
+        resumes += 1
+        if resumes > 30:
+            os.remove(part)
+            raise RuntimeError(f"still incomplete after {resumes} resumes "
+                               f"({done >> 20} MB"
+                               + (f" of {want >> 20} MB)" if want else ")"))
+        print(f"    stream ended at {done >> 20} MB"
+              + (f" of {want >> 20} MB" if want else "")
+              + f"; resuming ({resumes})", flush=True)
+        time.sleep(3)
+    os.replace(part, path)
+    print(f"    done: {done >> 20} MB in {time.time() - t0:.0f}s"
+          + (f", {resumes} resumes" if resumes else ""))
 
 
 def upload(tag: str, path: str) -> list[str]:

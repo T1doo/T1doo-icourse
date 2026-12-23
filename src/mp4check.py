@@ -34,6 +34,31 @@ def truncated(read_at: Callable[[int, int], bytes], total: int) -> bool:
     return False
 
 
+def expected_size(path: str) -> int | None:
+    """Total size the file's own box headers promise, if it is truncated.
+
+    Returns None if the file is complete or the size cannot be told yet
+    (e.g. not even the moov box has arrived).
+    """
+    total = os.path.getsize(path)
+    with open(path, "rb") as f:
+        off = 0
+        while off < total:
+            f.seek(off)
+            hdr = f.read(16)
+            if len(hdr) < 16:
+                return None
+            size = struct.unpack(">I", hdr[:4])[0]
+            if size == 1:
+                size = struct.unpack(">Q", hdr[8:16])[0]
+            elif size == 0 or size < 8:
+                return None
+            if off + size > total:
+                return off + size if hdr[4:8] == b"mdat" else None
+            off += size
+    return None
+
+
 def file_truncated(path: str) -> bool:
     total = os.path.getsize(path)
     with open(path, "rb") as f:
