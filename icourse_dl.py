@@ -21,6 +21,7 @@ import time
 
 from src.api.icourse import ICourseClient
 from src.api.webvpn import WebVPNSession
+from src.mp4check import assets_truncated, file_truncated
 
 # Chinese course title -> ASCII release tag
 COURSE_SLUGS = {
@@ -190,12 +191,49 @@ def ensure_release(tag: str, title: str) -> set[str]:
         gh("release", "create", tag, "--title", title,
            "--notes", f"iCourse replays: {title}")
         return set()
-    # A whole-lecture .mp4 under MIN_LECTURE_BYTES is a truncated upload of a
-    # replay that was still processing: treat it as missing so it is redone
-    # (upload uses --clobber).
-    return {a["name"] for a in json.loads(r.stdout)["assets"]
-            if not (a["name"].endswith(".mp4")
-                    and a.get("size", MIN_LECTURE_BYTES) < MIN_LECTURE_BYTES)}
+    names = {a["name"] for a in json.loads(r.stdout)["assets"]}
+    # Lectures uploaded truncated (replay was still processing) are treated
+    # as missing so they are redone; their old assets are removed first.
+    for bad in truncated_lectures(tag):
+        print(f"[redo] {bad}: uploaded copy is truncated")
+        names.discard(bad)
+        names.discard(bad + ".part00")
+    return names
+
+
+def lecture_assets(tag: str) -> dict[str, list[dict]]:
+    """Map lecture file name -> its release assets (parts in order)."""
+    repo = os.environ.get("GITHUB_REPOSITORY", "")
+    r = gh("api", f"repos/{repo}/releases/tags/{tag}", capture=True)
+    groups: dict[str, list[dict]] = {}
+    for a in json.loads(r.stdout)["assets"]:
+        m = re.match(r"(.+\.mp4)(\.part\d+)?$", a["name"])
+        if m:
+            groups.setdefault(m.group(1), []).append(a)
+    for g in groups.values():
+        g.sort(key=lambda a: a["name"])
+    return groups
+
+
+def truncated_lectures(tag: str) -> list[str]:
+    repo = os.environ.get("GITHUB_REPOSITORY", "")
+    token = os.environ.get("GH_TOKEN", "")
+    if not repo or not token:
+        return []
+    bad = []
+    for name, parts in lecture_assets(tag).items():
+        try:
+            if (sum(p["size"] for p in parts) < MIN_LECTURE_BYTES
+                    or assets_truncated(repo, parts, token)):
+                bad.append(name)
+        except Exception as e:  # never block a run on the check itself
+            print(f"[warn] could not check {name}: {e}")
+    return bad
+
+
+def delete_lecture_assets(tag: str, name: str) -> None:
+    for a in lecture_assets(tag).get(name, []):
+        gh("release", "delete-asset", tag, a["name"], "-y", check=False)
 
 
 MIN_LECTURE_BYTES = 200 << 20
@@ -220,10 +258,10 @@ def download(client: ICourseClient, url: str, path: str):
     # A replay that is still being processed can come back as a short,
     # truncated stream without content-length (seen 2026-12-17: 23 MB for a
     # 2h45m lecture). Real lectures are always well over 200 MB.
-    if done < MIN_LECTURE_BYTES:
+    if done < MIN_LECTURE_BYTES or file_truncated(path + ".part"):
         os.remove(path + ".part")
-        raise RuntimeError(f"only {done >> 20} MB received; replay probably "
-                           "not ready yet")
+        raise RuntimeError(f"truncated ({done >> 20} MB received); replay "
+                           "probably not ready yet")
     os.replace(path + ".part", path)
     print(f"    done: {done >> 20} MB in {time.time() - t0:.0f}s")
 
@@ -310,6 +348,7 @@ def download_course(client, cid: str, dates: set[str], workdir: str,
                     time.sleep(10)
                     client = ensure_alive(client)
                     url = client.get_video_url(cid, l["sub_id"])
+            delete_lecture_assets(tag, name)
             entry["assets"] = upload(tag, path)
             summary(f"- {name}: uploaded")
         except SystemExit:
