@@ -2,7 +2,7 @@
 
 - iCourse course_id：38200
 - GitHub Release：[linalg-38200](https://github.com/T1doo/T1doo-icourse/releases/tag/linalg-38200)
-- 已下载 30 节，共 49.9 GB（截至 2026-12-23）
+- 已下载 31 节，共 51.5 GB（截至 2026-12-25）
 
 超过 2 GB 的视频被拆成 `.part00`、`.part01`，把同一节的所有分片下载到同一文件夹后合并：
 
@@ -47,5 +47,6 @@ copy /b 文件名.mp4.part00+文件名.mp4.part01 文件名.mp4
 | 28 | 2026-12-15 | 周二 | 第1-2节 | 1.7 GB | [mp4](https://github.com/T1doo/T1doo-icourse/releases/download/linalg-38200/2026-12-15_s01-02.mp4) |
 | 29 | 2026-12-17 | 周四 | 第3-4节 | 1.7 GB | [mp4](https://github.com/T1doo/T1doo-icourse/releases/download/linalg-38200/2026-12-17_s03-04.mp4) |
 | 30 | 2026-12-22 | 周二 | 第1-2节 | 1.7 GB | [mp4](https://github.com/T1doo/T1doo-icourse/releases/download/linalg-38200/2026-12-22_s01-02.mp4) |
+| 31 | 2026-12-24 | 周四 | 第3-4节 | 1.7 GB | [mp4](https://github.com/T1doo/T1doo-icourse/releases/download/linalg-38200/2026-12-24_s03-04.mp4) |
 
 课程还未结课，新讲次需要再运行一次下载后才会出现在这里。
